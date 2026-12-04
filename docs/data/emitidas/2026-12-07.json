@@ -1,0 +1,258 @@
+{
+  "fecha_viaje": "2026-12-07",
+  "servicios": [
+    {
+      "hora_salida": "08:00",
+      "operador": "Turismo Tacna Internacional",
+      "tipo_bus": "King Service",
+      "asientos_totales": 49,
+      "ocupacion_d3": 19,
+      "ocupacion_predicha": 37.6,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "12:00",
+      "operador": "Turismo Tacna Internacional",
+      "tipo_bus": "King Service",
+      "asientos_totales": 49,
+      "ocupacion_d3": 14,
+      "ocupacion_predicha": 33.5,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "14:00",
+      "operador": "Terramovil",
+      "tipo_bus": "TERRA PRIME",
+      "asientos_totales": 62,
+      "ocupacion_d3": 11,
+      "ocupacion_predicha": 38.9,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "14:30",
+      "operador": "Turismo Tacna Internacional",
+      "tipo_bus": "King Service",
+      "asientos_totales": 49,
+      "ocupacion_d3": 9,
+      "ocupacion_predicha": 29.1,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "14:30",
+      "operador": "Ronco Perú",
+      "tipo_bus": "COMERCIAL",
+      "asientos_totales": 60,
+      "ocupacion_d3": 2,
+      "ocupacion_predicha": 31.8,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "15:00",
+      "operador": "Allinbus",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 60,
+      "ocupacion_d3": 2,
+      "ocupacion_predicha": 44.0,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "15:00",
+      "operador": "Terramovil",
+      "tipo_bus": "TERRA PLUS",
+      "asientos_totales": 40,
+      "ocupacion_d3": 3,
+      "ocupacion_predicha": 25.7,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "15:30",
+      "operador": "Allinbus",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 60,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 42.0,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:00",
+      "operador": "Terramovil",
+      "tipo_bus": "TERRA PLUS",
+      "asientos_totales": 39,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 25.6,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:00",
+      "operador": "Allinbus",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 60,
+      "ocupacion_d3": 3,
+      "ocupacion_predicha": 42.8,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:15",
+      "operador": "Allinbus",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 60,
+      "ocupacion_d3": 2,
+      "ocupacion_predicha": 44.0,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:30",
+      "operador": "Turismo Cautivo",
+      "tipo_bus": "MASTER",
+      "asientos_totales": 60,
+      "ocupacion_d3": 7,
+      "ocupacion_predicha": 31.2,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:30",
+      "operador": "Ronco Perú",
+      "tipo_bus": "COMERCIAL",
+      "asientos_totales": 60,
+      "ocupacion_d3": 2,
+      "ocupacion_predicha": 31.0,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:45",
+      "operador": "Allinbus",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 60,
+      "ocupacion_d3": 2,
+      "ocupacion_predicha": 44.0,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:00",
+      "operador": "Turismo Cautivo",
+      "tipo_bus": "MASTER",
+      "asientos_totales": 60,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 31.9,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:00",
+      "operador": "Expreso Jireh",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 66,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 41.4,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:00",
+      "operador": "Allinbus",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 60,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 43.5,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:05",
+      "operador": "Allinbus",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 60,
+      "ocupacion_d3": 2,
+      "ocupacion_predicha": 40.3,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:30",
+      "operador": "Turismo Cautivo",
+      "tipo_bus": "MASTER",
+      "asientos_totales": 60,
+      "ocupacion_d3": 12,
+      "ocupacion_predicha": 34.8,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:30",
+      "operador": "Sajybus",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 60,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 41.4,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:30",
+      "operador": "Terramovil",
+      "tipo_bus": "TERRA PRIME",
+      "asientos_totales": 64,
+      "ocupacion_d3": 9,
+      "ocupacion_predicha": 30.9,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:30",
+      "operador": "Allinbus",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 60,
+      "ocupacion_d3": 1,
+      "ocupacion_predicha": 42.1,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:45",
+      "operador": "Allinbus",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 60,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 38.2,
+      "emitido_en": "2026-12-04",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    }
+  ]
+}
