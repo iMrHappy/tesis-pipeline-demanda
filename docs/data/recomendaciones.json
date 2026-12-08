@@ -1,6 +1,6 @@
 {
   "version_esquema": 3,
-  "generado_en": "2026-12-07",
+  "generado_en": "2026-12-08",
   "modelo": "XGBoost",
   "entrenado_en": "2026-11-09T18:16:41-05:00",
   "horizonte": "D+3",
@@ -511,7 +511,7 @@
           "operador": "Ronco Perú",
           "tipo_bus": "COMERCIAL",
           "asientos_totales": 60,
-          "ocupacion_d3": 5,
+          "ocupacion_d3": 2,
           "ocupacion_predicha": 14,
           "ocupacion_predicha_pct": 23.3,
           "ocupacion_real": 14,
@@ -703,7 +703,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 2,
+          "ocupacion_d3": 3,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
           "ocupacion_real": 27,
@@ -931,7 +931,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 0,
+          "ocupacion_d3": 2,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
           "ocupacion_real": 14,
@@ -1466,7 +1466,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 3,
+          "ocupacion_d3": 0,
           "ocupacion_predicha": 24,
           "ocupacion_predicha_pct": 40.0,
           "ocupacion_real": 34,
@@ -1538,7 +1538,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 0,
+          "ocupacion_d3": 14,
           "ocupacion_predicha": 36,
           "ocupacion_predicha_pct": 60.0,
           "ocupacion_real": 27,
@@ -2400,7 +2400,7 @@
           "operador": "Ronco Perú",
           "tipo_bus": "COMERCIAL",
           "asientos_totales": 60,
-          "ocupacion_d3": 2,
+          "ocupacion_d3": 0,
           "ocupacion_predicha": 21,
           "ocupacion_predicha_pct": 35.0,
           "ocupacion_real": 18,
@@ -2460,7 +2460,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 4,
+          "ocupacion_d3": 1,
           "ocupacion_predicha": 33,
           "ocupacion_predicha_pct": 55.0,
           "ocupacion_real": 16,
@@ -2628,7 +2628,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 4,
+          "ocupacion_d3": 0,
           "ocupacion_predicha": 30,
           "ocupacion_predicha_pct": 50.0,
           "ocupacion_real": 11,
@@ -3619,7 +3619,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 0,
+          "ocupacion_d3": 4,
           "ocupacion_predicha": 39,
           "ocupacion_predicha_pct": 65.0,
           "ocupacion_real": 9,
@@ -4814,7 +4814,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 1,
+          "ocupacion_d3": 3,
           "ocupacion_predicha": 36,
           "ocupacion_predicha_pct": 60.0,
           "ocupacion_real": 14,
@@ -6400,7 +6400,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 4,
+          "ocupacion_d3": 1,
           "ocupacion_predicha": 29,
           "ocupacion_predicha_pct": 48.3,
           "ocupacion_real": 8,
@@ -7147,7 +7147,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 8,
+          "ocupacion_d3": 7,
           "ocupacion_predicha": 35,
           "ocupacion_predicha_pct": 58.3,
           "ocupacion_real": 35,
@@ -8469,7 +8469,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 1,
+          "ocupacion_d3": 10,
           "ocupacion_predicha": 27,
           "ocupacion_predicha_pct": 45.0,
           "ocupacion_real": 28,
@@ -8589,7 +8589,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 9,
+          "ocupacion_d3": 1,
           "ocupacion_predicha": 35,
           "ocupacion_predicha_pct": 58.3,
           "ocupacion_real": 17,
@@ -9899,7 +9899,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 4,
+          "ocupacion_d3": 14,
           "ocupacion_predicha": 44,
           "ocupacion_predicha_pct": 73.3,
           "ocupacion_real": 37,
@@ -10817,7 +10817,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 3,
+          "ocupacion_d3": 0,
           "ocupacion_predicha": 25,
           "ocupacion_predicha_pct": 41.7,
           "ocupacion_real": 16,
@@ -11224,7 +11224,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 0,
+          "ocupacion_d3": 1,
           "ocupacion_predicha": 34,
           "ocupacion_predicha_pct": 56.7,
           "ocupacion_real": 22,
@@ -12458,7 +12458,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 1,
+          "ocupacion_d3": 6,
           "ocupacion_predicha": 33,
           "ocupacion_predicha_pct": 55.0,
           "ocupacion_real": 28,
@@ -12590,7 +12590,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 1,
+          "ocupacion_d3": 5,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
           "ocupacion_real": 40,
@@ -13824,7 +13824,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 3,
+          "ocupacion_d3": 16,
           "ocupacion_predicha": 39,
           "ocupacion_predicha_pct": 65.0,
           "ocupacion_real": 15,
@@ -14832,11 +14832,11 @@
       "fecha_viaje": "2026-11-06",
       "n_servicios": 36,
       "asientos_totales": 1981,
-      "pasajeros_previstos": 1080,
+      "pasajeros_previstos": 1091,
       "pasajeros_reales": 1285,
-      "ocupacion_predicha_pct": 54.5,
+      "ocupacion_predicha_pct": 55.1,
       "ocupacion_real_pct": 64.9,
-      "mae_dia": 18.69,
+      "mae_dia": 18.39,
       "grupos_decisorios": 3,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -14848,9 +14848,9 @@
           "tipo_bus": "BUS CAMA",
           "n_servicios": 13,
           "asientos_totales": 748,
-          "pasajeros_previstos": 373,
+          "pasajeros_previstos": 384,
           "pasajeros_reales": 621,
-          "ocupacion_predicha_pct": 49.9,
+          "ocupacion_predicha_pct": 51.3,
           "ocupacion_real_pct": 83.0,
           "delta_buses": -1,
           "delta_regla": -2,
@@ -15251,11 +15251,11 @@
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
           "ocupacion_d3": 6,
-          "ocupacion_predicha": 28,
-          "ocupacion_predicha_pct": 46.7,
+          "ocupacion_predicha": 39,
+          "ocupacion_predicha_pct": 65.0,
           "ocupacion_real": 51,
           "ocupacion_real_pct": 85.0,
-          "error_abs": 23
+          "error_abs": 12
         },
         {
           "hora_salida": "19:00",
@@ -15478,7 +15478,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 13,
+          "ocupacion_d3": 5,
           "ocupacion_predicha": 41,
           "ocupacion_predicha_pct": 68.3,
           "ocupacion_real": 45,
@@ -16201,7 +16201,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 0,
+          "ocupacion_d3": 5,
           "ocupacion_predicha": 25,
           "ocupacion_predicha_pct": 41.7,
           "ocupacion_real": 21,
@@ -16262,11 +16262,11 @@
       "fecha_viaje": "2026-11-04",
       "n_servicios": 32,
       "asientos_totales": 1697,
-      "pasajeros_previstos": 859,
+      "pasajeros_previstos": 865,
       "pasajeros_reales": 664,
-      "ocupacion_predicha_pct": 50.6,
+      "ocupacion_predicha_pct": 51.0,
       "ocupacion_real_pct": 39.1,
-      "mae_dia": 11.03,
+      "mae_dia": 11.22,
       "grupos_decisorios": 2,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -16390,9 +16390,9 @@
           "tipo_bus": "DOBLE VIP",
           "n_servicios": 1,
           "asientos_totales": 43,
-          "pasajeros_previstos": 29,
+          "pasajeros_previstos": 32,
           "pasajeros_reales": 10,
-          "ocupacion_predicha_pct": 67.4,
+          "ocupacion_predicha_pct": 74.4,
           "ocupacion_real_pct": 23.3,
           "delta_buses": 0,
           "delta_regla": 0,
@@ -16502,9 +16502,9 @@
           "tipo_bus": "PREMIUM",
           "n_servicios": 1,
           "asientos_totales": 49,
-          "pasajeros_previstos": 27,
+          "pasajeros_previstos": 30,
           "pasajeros_reales": 18,
-          "ocupacion_predicha_pct": 55.1,
+          "ocupacion_predicha_pct": 61.2,
           "ocupacion_real_pct": 36.7,
           "delta_buses": 0,
           "delta_regla": 0,
@@ -16645,11 +16645,11 @@
           "tipo_bus": "PREMIUM",
           "asientos_totales": 49,
           "ocupacion_d3": 9,
-          "ocupacion_predicha": 27,
-          "ocupacion_predicha_pct": 55.1,
+          "ocupacion_predicha": 30,
+          "ocupacion_predicha_pct": 61.2,
           "ocupacion_real": 18,
           "ocupacion_real_pct": 36.7,
-          "error_abs": 9
+          "error_abs": 12
         },
         {
           "hora_salida": "18:30",
@@ -16837,11 +16837,11 @@
           "tipo_bus": "DOBLE VIP",
           "asientos_totales": 43,
           "ocupacion_d3": 0,
-          "ocupacion_predicha": 29,
-          "ocupacion_predicha_pct": 67.4,
+          "ocupacion_predicha": 32,
+          "ocupacion_predicha_pct": 74.4,
           "ocupacion_real": 10,
           "ocupacion_real_pct": 23.3,
-          "error_abs": 19
+          "error_abs": 22
         },
         {
           "hora_salida": "20:45",
@@ -16860,7 +16860,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 2,
+          "ocupacion_d3": 5,
           "ocupacion_predicha": 32,
           "ocupacion_predicha_pct": 53.3,
           "ocupacion_real": 30,
@@ -17999,11 +17999,11 @@
       "fecha_viaje": "2026-11-01",
       "n_servicios": 34,
       "asientos_totales": 1880,
-      "pasajeros_previstos": 871,
+      "pasajeros_previstos": 873,
       "pasajeros_reales": 1261,
-      "ocupacion_predicha_pct": 46.3,
+      "ocupacion_predicha_pct": 46.4,
       "ocupacion_real_pct": 67.1,
-      "mae_dia": 12.47,
+      "mae_dia": 12.35,
       "grupos_decisorios": 3,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -18015,9 +18015,9 @@
           "tipo_bus": "BUS CAMA",
           "n_servicios": 14,
           "asientos_totales": 808,
-          "pasajeros_previstos": 384,
+          "pasajeros_previstos": 386,
           "pasajeros_reales": 540,
-          "ocupacion_predicha_pct": 47.5,
+          "ocupacion_predicha_pct": 47.8,
           "ocupacion_real_pct": 66.8,
           "delta_buses": 0,
           "delta_regla": -2,
@@ -18298,11 +18298,11 @@
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
           "ocupacion_d3": 5,
-          "ocupacion_predicha": 25,
-          "ocupacion_predicha_pct": 41.7,
+          "ocupacion_predicha": 28,
+          "ocupacion_predicha_pct": 46.7,
           "ocupacion_real": 58,
           "ocupacion_real_pct": 96.7,
-          "error_abs": 33
+          "error_abs": 30
         },
         {
           "hora_salida": "17:30",
@@ -18598,11 +18598,11 @@
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 44,
           "ocupacion_d3": 1,
-          "ocupacion_predicha": 35,
-          "ocupacion_predicha_pct": 79.5,
+          "ocupacion_predicha": 34,
+          "ocupacion_predicha_pct": 77.3,
           "ocupacion_real": 32,
           "ocupacion_real_pct": 72.7,
-          "error_abs": 3
+          "error_abs": 2
         },
         {
           "hora_salida": "22:15",
@@ -18634,11 +18634,11 @@
       "fecha_viaje": "2026-10-31",
       "n_servicios": 47,
       "asientos_totales": 2615,
-      "pasajeros_previstos": 1499,
+      "pasajeros_previstos": 1507,
       "pasajeros_reales": 1427,
-      "ocupacion_predicha_pct": 57.3,
+      "ocupacion_predicha_pct": 57.6,
       "ocupacion_real_pct": 54.6,
-      "mae_dia": 13.36,
+      "mae_dia": 13.19,
       "grupos_decisorios": 4,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -18650,9 +18650,9 @@
           "tipo_bus": "BUS CAMA",
           "n_servicios": 16,
           "asientos_totales": 928,
-          "pasajeros_previstos": 465,
+          "pasajeros_previstos": 473,
           "pasajeros_reales": 586,
-          "ocupacion_predicha_pct": 50.1,
+          "ocupacion_predicha_pct": 51.0,
           "ocupacion_real_pct": 63.1,
           "delta_buses": 0,
           "delta_regla": -2,
@@ -18989,11 +18989,11 @@
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
           "ocupacion_d3": 22,
-          "ocupacion_predicha": 37,
-          "ocupacion_predicha_pct": 61.7,
+          "ocupacion_predicha": 45,
+          "ocupacion_predicha_pct": 75.0,
           "ocupacion_real": 59,
           "ocupacion_real_pct": 98.3,
-          "error_abs": 22
+          "error_abs": 14
         },
         {
           "hora_salida": "17:00",
@@ -20071,7 +20071,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 7,
+          "ocupacion_d3": 6,
           "ocupacion_predicha": 15,
           "ocupacion_predicha_pct": 25.0,
           "ocupacion_real": 36,
@@ -20120,11 +20120,11 @@
       "fecha_viaje": "2026-10-29",
       "n_servicios": 40,
       "asientos_totales": 2128,
-      "pasajeros_previstos": 1088,
+      "pasajeros_previstos": 1087,
       "pasajeros_reales": 1273,
       "ocupacion_predicha_pct": 51.1,
       "ocupacion_real_pct": 59.8,
-      "mae_dia": 11.97,
+      "mae_dia": 11.55,
       "grupos_decisorios": 3,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -20184,15 +20184,15 @@
           "tipo_bus": "GOLD",
           "n_servicios": 2,
           "asientos_totales": 86,
-          "pasajeros_previstos": 53,
+          "pasajeros_previstos": 43,
           "pasajeros_reales": 61,
-          "ocupacion_predicha_pct": 61.6,
+          "ocupacion_predicha_pct": 50.0,
           "ocupacion_real_pct": 70.9,
-          "delta_buses": 0,
+          "delta_buses": -1,
           "delta_regla": 0,
           "delta_correcto": 0,
-          "error_decision": 0,
-          "etiqueta": "Mantener",
+          "error_decision": -1,
+          "etiqueta": "Reducir",
           "decide": false
         },
         {
@@ -20248,9 +20248,9 @@
           "tipo_bus": "BUS CAMA",
           "n_servicios": 2,
           "asientos_totales": 120,
-          "pasajeros_previstos": 69,
+          "pasajeros_previstos": 78,
           "pasajeros_reales": 109,
-          "ocupacion_predicha_pct": 57.5,
+          "ocupacion_predicha_pct": 65.0,
           "ocupacion_real_pct": 90.8,
           "delta_buses": 0,
           "delta_regla": 0,
@@ -20511,11 +20511,11 @@
           "tipo_bus": "GOLD",
           "asientos_totales": 43,
           "ocupacion_d3": 6,
-          "ocupacion_predicha": 35,
-          "ocupacion_predicha_pct": 81.4,
+          "ocupacion_predicha": 25,
+          "ocupacion_predicha_pct": 58.1,
           "ocupacion_real": 26,
           "ocupacion_real_pct": 60.5,
-          "error_abs": 9
+          "error_abs": 1
         },
         {
           "hora_salida": "18:00",
@@ -20667,11 +20667,11 @@
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
           "ocupacion_d3": 12,
-          "ocupacion_predicha": 27,
-          "ocupacion_predicha_pct": 45.0,
+          "ocupacion_predicha": 36,
+          "ocupacion_predicha_pct": 60.0,
           "ocupacion_real": 56,
           "ocupacion_real_pct": 93.3,
-          "error_abs": 29
+          "error_abs": 20
         },
         {
           "hora_salida": "19:30",
@@ -21654,11 +21654,11 @@
       "fecha_viaje": "2026-10-27",
       "n_servicios": 37,
       "asientos_totales": 1975,
-      "pasajeros_previstos": 1015,
+      "pasajeros_previstos": 1012,
       "pasajeros_reales": 839,
-      "ocupacion_predicha_pct": 51.4,
+      "ocupacion_predicha_pct": 51.2,
       "ocupacion_real_pct": 42.5,
-      "mae_dia": 10.49,
+      "mae_dia": 10.41,
       "grupos_decisorios": 3,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -21846,9 +21846,9 @@
           "tipo_bus": "BUS CAMA",
           "n_servicios": 1,
           "asientos_totales": 52,
-          "pasajeros_previstos": 38,
+          "pasajeros_previstos": 35,
           "pasajeros_reales": 28,
-          "ocupacion_predicha_pct": 73.1,
+          "ocupacion_predicha_pct": 67.3,
           "ocupacion_real_pct": 53.8,
           "delta_buses": 0,
           "delta_regla": 0,
@@ -22049,11 +22049,11 @@
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 52,
           "ocupacion_d3": 6,
-          "ocupacion_predicha": 38,
-          "ocupacion_predicha_pct": 73.1,
+          "ocupacion_predicha": 35,
+          "ocupacion_predicha_pct": 67.3,
           "ocupacion_real": 28,
           "ocupacion_real_pct": 53.8,
-          "error_abs": 10
+          "error_abs": 7
         },
         {
           "hora_salida": "18:30",
@@ -22373,11 +22373,11 @@
       "fecha_viaje": "2026-10-26",
       "n_servicios": 35,
       "asientos_totales": 1885,
-      "pasajeros_previstos": 896,
+      "pasajeros_previstos": 895,
       "pasajeros_reales": 1057,
       "ocupacion_predicha_pct": 47.5,
       "ocupacion_real_pct": 56.1,
-      "mae_dia": 13.51,
+      "mae_dia": 13.49,
       "grupos_decisorios": 2,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -22469,9 +22469,9 @@
           "tipo_bus": "Super Cama",
           "n_servicios": 2,
           "asientos_totales": 64,
-          "pasajeros_previstos": 62,
+          "pasajeros_previstos": 61,
           "pasajeros_reales": 33,
-          "ocupacion_predicha_pct": 96.9,
+          "ocupacion_predicha_pct": 95.3,
           "ocupacion_real_pct": 51.6,
           "delta_buses": 1,
           "delta_regla": 1,
@@ -22864,11 +22864,11 @@
           "tipo_bus": "Super Cama",
           "asientos_totales": 32,
           "ocupacion_d3": 2,
-          "ocupacion_predicha": 30,
-          "ocupacion_predicha_pct": 93.8,
+          "ocupacion_predicha": 29,
+          "ocupacion_predicha_pct": 90.6,
           "ocupacion_real": 16,
           "ocupacion_real_pct": 50.0,
-          "error_abs": 14
+          "error_abs": 13
         },
         {
           "hora_salida": "19:30",
@@ -23019,7 +23019,7 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 4,
+          "ocupacion_d3": 3,
           "ocupacion_predicha": 25,
           "ocupacion_predicha_pct": 41.7,
           "ocupacion_real": 27,
@@ -25069,11 +25069,11 @@
       "fecha_viaje": "2026-10-15",
       "n_servicios": 14,
       "asientos_totales": 702,
-      "pasajeros_previstos": 449,
+      "pasajeros_previstos": 448,
       "pasajeros_reales": 457,
-      "ocupacion_predicha_pct": 64.0,
+      "ocupacion_predicha_pct": 63.8,
       "ocupacion_real_pct": 65.1,
-      "mae_dia": 9.71,
+      "mae_dia": 9.79,
       "grupos_decisorios": 1,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -25085,9 +25085,9 @@
           "tipo_bus": "BUS CAMA",
           "n_servicios": 4,
           "asientos_totales": 224,
-          "pasajeros_previstos": 134,
+          "pasajeros_previstos": 133,
           "pasajeros_reales": 163,
-          "ocupacion_predicha_pct": 59.8,
+          "ocupacion_predicha_pct": 59.4,
           "ocupacion_real_pct": 72.8,
           "delta_buses": -1,
           "delta_regla": -1,
@@ -25276,11 +25276,11 @@
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
           "ocupacion_d3": 9,
-          "ocupacion_predicha": 37,
-          "ocupacion_predicha_pct": 61.7,
+          "ocupacion_predicha": 36,
+          "ocupacion_predicha_pct": 60.0,
           "ocupacion_real": 53,
           "ocupacion_real_pct": 88.3,
-          "error_abs": 16
+          "error_abs": 17
         },
         {
           "hora_salida": "18:30",
@@ -27086,11 +27086,11 @@
       "fecha_viaje": "2026-10-06",
       "n_servicios": 13,
       "asientos_totales": 667,
-      "pasajeros_previstos": 397,
+      "pasajeros_previstos": 395,
       "pasajeros_reales": 308,
-      "ocupacion_predicha_pct": 59.5,
+      "ocupacion_predicha_pct": 59.2,
       "ocupacion_real_pct": 46.2,
-      "mae_dia": 14.38,
+      "mae_dia": 14.54,
       "grupos_decisorios": 1,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -27102,9 +27102,9 @@
           "tipo_bus": "BUS CAMA",
           "n_servicios": 5,
           "asientos_totales": 284,
-          "pasajeros_previstos": 157,
+          "pasajeros_previstos": 155,
           "pasajeros_reales": 143,
-          "ocupacion_predicha_pct": 55.3,
+          "ocupacion_predicha_pct": 54.6,
           "ocupacion_real_pct": 50.4,
           "delta_buses": 0,
           "delta_regla": -1,
@@ -27357,11 +27357,11 @@
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
           "ocupacion_d3": 10,
-          "ocupacion_predicha": 39,
-          "ocupacion_predicha_pct": 65.0,
+          "ocupacion_predicha": 37,
+          "ocupacion_predicha_pct": 61.7,
           "ocupacion_real": 39,
           "ocupacion_real_pct": 65.0,
-          "error_abs": 0
+          "error_abs": 2
         },
         {
           "hora_salida": "21:45",
@@ -28509,11 +28509,11 @@
       "fecha_viaje": "2026-10-01",
       "n_servicios": 12,
       "asientos_totales": 607,
-      "pasajeros_previstos": 412,
+      "pasajeros_previstos": 411,
       "pasajeros_reales": 445,
-      "ocupacion_predicha_pct": 67.9,
+      "ocupacion_predicha_pct": 67.7,
       "ocupacion_real_pct": 73.3,
-      "mae_dia": 10.25,
+      "mae_dia": 10.33,
       "grupos_decisorios": 1,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -28557,9 +28557,9 @@
           "tipo_bus": "Premium Plus",
           "n_servicios": 1,
           "asientos_totales": 43,
-          "pasajeros_previstos": 33,
+          "pasajeros_previstos": 32,
           "pasajeros_reales": 35,
-          "ocupacion_predicha_pct": 76.7,
+          "ocupacion_predicha_pct": 74.4,
           "ocupacion_real_pct": 81.4,
           "delta_buses": 0,
           "delta_regla": 0,
@@ -28696,11 +28696,11 @@
           "tipo_bus": "Premium Plus",
           "asientos_totales": 43,
           "ocupacion_d3": 10,
-          "ocupacion_predicha": 33,
-          "ocupacion_predicha_pct": 76.7,
+          "ocupacion_predicha": 32,
+          "ocupacion_predicha_pct": 74.4,
           "ocupacion_real": 35,
           "ocupacion_real_pct": 81.4,
-          "error_abs": 2
+          "error_abs": 3
         },
         {
           "hora_salida": "19:30",
@@ -28816,11 +28816,11 @@
       "fecha_viaje": "2026-09-30",
       "n_servicios": 11,
       "asientos_totales": 547,
-      "pasajeros_previstos": 305,
+      "pasajeros_previstos": 306,
       "pasajeros_reales": 277,
-      "ocupacion_predicha_pct": 55.8,
+      "ocupacion_predicha_pct": 55.9,
       "ocupacion_real_pct": 50.6,
-      "mae_dia": 6.36,
+      "mae_dia": 6.27,
       "grupos_decisorios": 1,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -28832,9 +28832,9 @@
           "tipo_bus": "BUS CAMA",
           "n_servicios": 4,
           "asientos_totales": 224,
-          "pasajeros_previstos": 96,
+          "pasajeros_previstos": 97,
           "pasajeros_reales": 107,
-          "ocupacion_predicha_pct": 42.9,
+          "ocupacion_predicha_pct": 43.3,
           "ocupacion_real_pct": 47.8,
           "delta_buses": -1,
           "delta_regla": -1,
@@ -29047,11 +29047,11 @@
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
           "ocupacion_d3": 0,
-          "ocupacion_predicha": 21,
-          "ocupacion_predicha_pct": 35.0,
+          "ocupacion_predicha": 22,
+          "ocupacion_predicha_pct": 36.7,
           "ocupacion_real": 36,
           "ocupacion_real_pct": 60.0,
-          "error_abs": 15
+          "error_abs": 14
         },
         {
           "hora_salida": "21:45",
@@ -29095,11 +29095,11 @@
       "fecha_viaje": "2026-09-29",
       "n_servicios": 13,
       "asientos_totales": 659,
-      "pasajeros_previstos": 362,
+      "pasajeros_previstos": 363,
       "pasajeros_reales": 292,
-      "ocupacion_predicha_pct": 54.9,
+      "ocupacion_predicha_pct": 55.1,
       "ocupacion_real_pct": 44.3,
-      "mae_dia": 10.92,
+      "mae_dia": 11.0,
       "grupos_decisorios": 1,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -29175,9 +29175,9 @@
           "tipo_bus": "Super Cama",
           "n_servicios": 1,
           "asientos_totales": 32,
-          "pasajeros_previstos": 30,
+          "pasajeros_previstos": 31,
           "pasajeros_reales": 10,
-          "ocupacion_predicha_pct": 93.8,
+          "ocupacion_predicha_pct": 96.9,
           "ocupacion_real_pct": 31.2,
           "delta_buses": 1,
           "delta_regla": 1,
@@ -29318,11 +29318,11 @@
           "tipo_bus": "Super Cama",
           "asientos_totales": 32,
           "ocupacion_d3": 5,
-          "ocupacion_predicha": 30,
-          "ocupacion_predicha_pct": 93.8,
+          "ocupacion_predicha": 31,
+          "ocupacion_predicha_pct": 96.9,
           "ocupacion_real": 10,
           "ocupacion_real_pct": 31.2,
-          "error_abs": 20
+          "error_abs": 21
         },
         {
           "hora_salida": "19:45",
@@ -29709,11 +29709,11 @@
       "fecha_viaje": "2026-09-26",
       "n_servicios": 12,
       "asientos_totales": 618,
-      "pasajeros_previstos": 323,
+      "pasajeros_previstos": 324,
       "pasajeros_reales": 262,
-      "ocupacion_predicha_pct": 52.3,
+      "ocupacion_predicha_pct": 52.4,
       "ocupacion_real_pct": 42.4,
-      "mae_dia": 11.92,
+      "mae_dia": 11.83,
       "grupos_decisorios": 1,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -29773,9 +29773,9 @@
           "tipo_bus": "Premium Plus",
           "n_servicios": 1,
           "asientos_totales": 43,
-          "pasajeros_previstos": 24,
+          "pasajeros_previstos": 25,
           "pasajeros_reales": 30,
-          "ocupacion_predicha_pct": 55.8,
+          "ocupacion_predicha_pct": 58.1,
           "ocupacion_real_pct": 69.8,
           "delta_buses": -1,
           "delta_regla": 0,
@@ -29880,11 +29880,11 @@
           "tipo_bus": "Premium Plus",
           "asientos_totales": 43,
           "ocupacion_d3": 5,
-          "ocupacion_predicha": 24,
-          "ocupacion_predicha_pct": 55.8,
+          "ocupacion_predicha": 25,
+          "ocupacion_predicha_pct": 58.1,
           "ocupacion_real": 30,
           "ocupacion_real_pct": 69.8,
-          "error_abs": 6
+          "error_abs": 5
         },
         {
           "hora_salida": "19:00",
@@ -30000,11 +30000,11 @@
       "fecha_viaje": "2026-09-25",
       "n_servicios": 11,
       "asientos_totales": 567,
-      "pasajeros_previstos": 281,
+      "pasajeros_previstos": 291,
       "pasajeros_reales": 449,
-      "ocupacion_predicha_pct": 49.6,
+      "ocupacion_predicha_pct": 51.3,
       "ocupacion_real_pct": 79.2,
-      "mae_dia": 16.18,
+      "mae_dia": 16.36,
       "grupos_decisorios": 1,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -30016,9 +30016,9 @@
           "tipo_bus": "BUS CAMA",
           "n_servicios": 5,
           "asientos_totales": 284,
-          "pasajeros_previstos": 133,
+          "pasajeros_previstos": 144,
           "pasajeros_reales": 221,
-          "ocupacion_predicha_pct": 46.8,
+          "ocupacion_predicha_pct": 50.7,
           "ocupacion_real_pct": 77.8,
           "delta_buses": -1,
           "delta_regla": -2,
@@ -30096,9 +30096,9 @@
           "tipo_bus": "EJECUTIVO",
           "n_servicios": 1,
           "asientos_totales": 46,
-          "pasajeros_previstos": 16,
+          "pasajeros_previstos": 15,
           "pasajeros_reales": 39,
-          "ocupacion_predicha_pct": 34.8,
+          "ocupacion_predicha_pct": 32.6,
           "ocupacion_real_pct": 84.8,
           "delta_buses": -1,
           "delta_regla": 0,
@@ -30191,11 +30191,11 @@
           "tipo_bus": "EJECUTIVO",
           "asientos_totales": 46,
           "ocupacion_d3": 15,
-          "ocupacion_predicha": 16,
-          "ocupacion_predicha_pct": 34.8,
+          "ocupacion_predicha": 15,
+          "ocupacion_predicha_pct": 32.6,
           "ocupacion_real": 39,
           "ocupacion_real_pct": 84.8,
-          "error_abs": 23
+          "error_abs": 24
         },
         {
           "hora_salida": "20:15",
@@ -30239,11 +30239,11 @@
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 44,
           "ocupacion_d3": 6,
-          "ocupacion_predicha": 25,
-          "ocupacion_predicha_pct": 56.8,
+          "ocupacion_predicha": 36,
+          "ocupacion_predicha_pct": 81.8,
           "ocupacion_real": 30,
           "ocupacion_real_pct": 68.2,
-          "error_abs": 5
+          "error_abs": 6
         },
         {
           "hora_salida": "22:15",
@@ -30901,11 +30901,11 @@
       "fecha_viaje": "2026-09-21",
       "n_servicios": 11,
       "asientos_totales": 547,
-      "pasajeros_previstos": 272,
+      "pasajeros_previstos": 271,
       "pasajeros_reales": 230,
-      "ocupacion_predicha_pct": 49.7,
+      "ocupacion_predicha_pct": 49.5,
       "ocupacion_real_pct": 42.0,
-      "mae_dia": 8.18,
+      "mae_dia": 8.09,
       "grupos_decisorios": 1,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -30933,9 +30933,9 @@
           "tipo_bus": "GOLD",
           "n_servicios": 1,
           "asientos_totales": 43,
-          "pasajeros_previstos": 26,
+          "pasajeros_previstos": 25,
           "pasajeros_reales": 22,
-          "ocupacion_predicha_pct": 60.5,
+          "ocupacion_predicha_pct": 58.1,
           "ocupacion_real_pct": 51.2,
           "delta_buses": -1,
           "delta_regla": 0,
@@ -31132,11 +31132,11 @@
           "tipo_bus": "GOLD",
           "asientos_totales": 43,
           "ocupacion_d3": 2,
-          "ocupacion_predicha": 26,
-          "ocupacion_predicha_pct": 60.5,
+          "ocupacion_predicha": 25,
+          "ocupacion_predicha_pct": 58.1,
           "ocupacion_real": 22,
           "ocupacion_real_pct": 51.2,
-          "error_abs": 4
+          "error_abs": 3
         },
         {
           "hora_salida": "21:45",
@@ -31181,7 +31181,7 @@
     {
       "fecha_viaje": "2026-12-08",
       "n_servicios": 79,
-      "ocupacion_predicha_pct": 58.3,
+      "ocupacion_predicha_pct": 58.2,
       "dias_a_feriado": 0,
       "recomendacion": "Aumentar",
       "resumen": {
@@ -31196,20 +31196,20 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "n_servicios": 28,
-          "asientos_totales": 1664,
-          "pasajeros_previstos": 1093.4,
-          "ocupacion_predicha_pct": 65.7,
+          "asientos_totales": 1648,
+          "pasajeros_previstos": 1079.5,
+          "ocupacion_predicha_pct": 65.5,
           "delta_buses": 1,
-          "delta_continuo": 0.615,
+          "delta_continuo": 0.607,
           "etiqueta": "Aumentar",
           "delta_regla": -2,
-          "soporte": 0.641,
+          "soporte": 0.632,
           "activaciones": {
             "R1_baja_lejos_reducir": 0.0,
             "R2_media_lejos_mantener": 0.0,
             "R3_alta_lejos_aumentar": 0.0,
-            "R4_baja_feriado_mantener": 0.359,
-            "R5_media_feriado_aumentar": 0.641,
+            "R4_baja_feriado_mantener": 0.368,
+            "R5_media_feriado_aumentar": 0.632,
             "R6_alta_feriado_urgente": 0.0
           },
           "decide": true
@@ -31795,21 +31795,21 @@
         },
         {
           "hora_salida": "14:30",
-          "operador": "Ronco Perú",
-          "tipo_bus": "COMERCIAL",
-          "asientos_totales": 60,
-          "ocupacion_d3": 2,
-          "ocupacion_predicha": 33.5,
-          "ocupacion_predicha_pct": 55.9
-        },
-        {
-          "hora_salida": "14:30",
           "operador": "Turismo Tacna Internacional",
           "tipo_bus": "King Service",
           "asientos_totales": 49,
           "ocupacion_d3": 9,
           "ocupacion_predicha": 30.3,
           "ocupacion_predicha_pct": 61.8
+        },
+        {
+          "hora_salida": "14:30",
+          "operador": "Ronco Perú",
+          "tipo_bus": "COMERCIAL",
+          "asientos_totales": 60,
+          "ocupacion_d3": 2,
+          "ocupacion_predicha": 33.5,
+          "ocupacion_predicha_pct": 55.9
         },
         {
           "hora_salida": "15:00",
@@ -31840,6 +31840,24 @@
         },
         {
           "hora_salida": "16:00",
+          "operador": "Turismo Atahualpa",
+          "tipo_bus": "SEMI CAMA",
+          "asientos_totales": 53,
+          "ocupacion_d3": 1,
+          "ocupacion_predicha": 32.7,
+          "ocupacion_predicha_pct": 61.7
+        },
+        {
+          "hora_salida": "16:00",
+          "operador": "Allinbus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 60,
+          "ocupacion_d3": 9,
+          "ocupacion_predicha": 50.1,
+          "ocupacion_predicha_pct": 83.5
+        },
+        {
+          "hora_salida": "16:00",
           "operador": "Terramovil",
           "tipo_bus": "TERRA PLUS",
           "asientos_totales": 39,
@@ -31855,24 +31873,6 @@
           "ocupacion_d3": 5,
           "ocupacion_predicha": 36.3,
           "ocupacion_predicha_pct": 49.0
-        },
-        {
-          "hora_salida": "16:00",
-          "operador": "Allinbus",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 60,
-          "ocupacion_d3": 9,
-          "ocupacion_predicha": 50.1,
-          "ocupacion_predicha_pct": 83.5
-        },
-        {
-          "hora_salida": "16:00",
-          "operador": "Turismo Atahualpa",
-          "tipo_bus": "SEMI CAMA",
-          "asientos_totales": 53,
-          "ocupacion_d3": 1,
-          "ocupacion_predicha": 32.7,
-          "ocupacion_predicha_pct": 61.7
         },
         {
           "hora_salida": "16:15",
@@ -31903,15 +31903,6 @@
         },
         {
           "hora_salida": "16:45",
-          "operador": "Tours Rodriguez",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 63,
-          "ocupacion_d3": 3,
-          "ocupacion_predicha": 44.6,
-          "ocupacion_predicha_pct": 70.8
-        },
-        {
-          "hora_salida": "16:45",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
@@ -31920,13 +31911,13 @@
           "ocupacion_predicha_pct": 78.4
         },
         {
-          "hora_salida": "17:00",
-          "operador": "Expreso Jireh",
+          "hora_salida": "16:45",
+          "operador": "Tours Rodriguez",
           "tipo_bus": "BUS CAMA",
-          "asientos_totales": 66,
-          "ocupacion_d3": 6,
-          "ocupacion_predicha": 45.2,
-          "ocupacion_predicha_pct": 68.5
+          "asientos_totales": 63,
+          "ocupacion_d3": 3,
+          "ocupacion_predicha": 44.6,
+          "ocupacion_predicha_pct": 70.8
         },
         {
           "hora_salida": "17:00",
@@ -31956,6 +31947,15 @@
           "ocupacion_predicha_pct": 74.3
         },
         {
+          "hora_salida": "17:00",
+          "operador": "Expreso Jireh",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 66,
+          "ocupacion_d3": 6,
+          "ocupacion_predicha": 45.2,
+          "ocupacion_predicha_pct": 68.5
+        },
+        {
           "hora_salida": "17:05",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
@@ -31966,30 +31966,12 @@
         },
         {
           "hora_salida": "17:30",
-          "operador": "Terramovil",
-          "tipo_bus": "TERRA PRIME",
-          "asientos_totales": 64,
-          "ocupacion_d3": 8,
-          "ocupacion_predicha": 30.2,
-          "ocupacion_predicha_pct": 47.2
-        },
-        {
-          "hora_salida": "17:30",
-          "operador": "Sajybus",
+          "operador": "Tours Rodriguez",
           "tipo_bus": "BUS CAMA",
-          "asientos_totales": 60,
-          "ocupacion_d3": 7,
-          "ocupacion_predicha": 48.3,
-          "ocupacion_predicha_pct": 80.6
-        },
-        {
-          "hora_salida": "17:30",
-          "operador": "Transportes Sullana Express",
-          "tipo_bus": "SUITE",
-          "asientos_totales": 64,
-          "ocupacion_d3": 4,
-          "ocupacion_predicha": 28.3,
-          "ocupacion_predicha_pct": 44.2
+          "asientos_totales": 63,
+          "ocupacion_d3": 3,
+          "ocupacion_predicha": 39.7,
+          "ocupacion_predicha_pct": 63.1
         },
         {
           "hora_salida": "17:30",
@@ -32002,6 +31984,24 @@
         },
         {
           "hora_salida": "17:30",
+          "operador": "Sajybus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 60,
+          "ocupacion_d3": 7,
+          "ocupacion_predicha": 48.3,
+          "ocupacion_predicha_pct": 80.6
+        },
+        {
+          "hora_salida": "17:30",
+          "operador": "Terramovil",
+          "tipo_bus": "TERRA PRIME",
+          "asientos_totales": 64,
+          "ocupacion_d3": 8,
+          "ocupacion_predicha": 30.2,
+          "ocupacion_predicha_pct": 47.2
+        },
+        {
+          "hora_salida": "17:30",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
@@ -32011,12 +32011,12 @@
         },
         {
           "hora_salida": "17:30",
-          "operador": "Tours Rodriguez",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 63,
-          "ocupacion_d3": 3,
-          "ocupacion_predicha": 39.7,
-          "ocupacion_predicha_pct": 63.1
+          "operador": "Transportes Sullana Express",
+          "tipo_bus": "SUITE",
+          "asientos_totales": 64,
+          "ocupacion_d3": 4,
+          "ocupacion_predicha": 28.3,
+          "ocupacion_predicha_pct": 44.2
         },
         {
           "hora_salida": "17:45",
@@ -32026,6 +32026,15 @@
           "ocupacion_d3": 2,
           "ocupacion_predicha": 43.0,
           "ocupacion_predicha_pct": 71.7
+        },
+        {
+          "hora_salida": "18:00",
+          "operador": "Allinbus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 60,
+          "ocupacion_d3": 9,
+          "ocupacion_predicha": 42.2,
+          "ocupacion_predicha_pct": 70.3
         },
         {
           "hora_salida": "18:00",
@@ -32057,29 +32066,11 @@
         {
           "hora_salida": "18:00",
           "operador": "Allinbus",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 60,
-          "ocupacion_d3": 9,
-          "ocupacion_predicha": 42.2,
-          "ocupacion_predicha_pct": 70.3
-        },
-        {
-          "hora_salida": "18:00",
-          "operador": "Allinbus",
           "tipo_bus": "GOLD",
           "asientos_totales": 43,
           "ocupacion_d3": 4,
           "ocupacion_predicha": 25.3,
           "ocupacion_predicha_pct": 58.8
-        },
-        {
-          "hora_salida": "18:15",
-          "operador": "Transportes Sullana Express",
-          "tipo_bus": "ECONOMICO",
-          "asientos_totales": 60,
-          "ocupacion_d3": 6,
-          "ocupacion_predicha": 27.1,
-          "ocupacion_predicha_pct": 45.1
         },
         {
           "hora_salida": "18:15",
@@ -32091,13 +32082,22 @@
           "ocupacion_predicha_pct": 52.8
         },
         {
+          "hora_salida": "18:15",
+          "operador": "Transportes Sullana Express",
+          "tipo_bus": "ECONOMICO",
+          "asientos_totales": 60,
+          "ocupacion_d3": 6,
+          "ocupacion_predicha": 27.1,
+          "ocupacion_predicha_pct": 45.1
+        },
+        {
           "hora_salida": "18:30",
-          "operador": "Transportes Chiclayo",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 52,
-          "ocupacion_d3": 8,
-          "ocupacion_predicha": 35.7,
-          "ocupacion_predicha_pct": 68.6
+          "operador": "Turismo Cautivo",
+          "tipo_bus": "PREMIUM",
+          "asientos_totales": 49,
+          "ocupacion_d3": 7,
+          "ocupacion_predicha": 21.8,
+          "ocupacion_predicha_pct": 44.5
         },
         {
           "hora_salida": "18:30",
@@ -32119,12 +32119,12 @@
         },
         {
           "hora_salida": "18:30",
-          "operador": "ITTSABUS",
-          "tipo_bus": "Super Cama",
-          "asientos_totales": 32,
-          "ocupacion_d3": 5,
-          "ocupacion_predicha": 19.9,
-          "ocupacion_predicha_pct": 62.1
+          "operador": "Transportes Chiclayo",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 52,
+          "ocupacion_d3": 8,
+          "ocupacion_predicha": 35.7,
+          "ocupacion_predicha_pct": 68.6
         },
         {
           "hora_salida": "18:30",
@@ -32137,21 +32137,21 @@
         },
         {
           "hora_salida": "18:30",
+          "operador": "ITTSABUS",
+          "tipo_bus": "Super Cama",
+          "asientos_totales": 32,
+          "ocupacion_d3": 5,
+          "ocupacion_predicha": 19.9,
+          "ocupacion_predicha_pct": 62.1
+        },
+        {
+          "hora_salida": "18:30",
           "operador": "Transportes Crucero",
           "tipo_bus": "Golden Class",
           "asientos_totales": 69,
           "ocupacion_d3": 4,
           "ocupacion_predicha": 20.6,
           "ocupacion_predicha_pct": 29.9
-        },
-        {
-          "hora_salida": "18:30",
-          "operador": "Turismo Cautivo",
-          "tipo_bus": "PREMIUM",
-          "asientos_totales": 49,
-          "ocupacion_d3": 7,
-          "ocupacion_predicha": 21.8,
-          "ocupacion_predicha_pct": 44.5
         },
         {
           "hora_salida": "18:35",
@@ -32173,12 +32173,12 @@
         },
         {
           "hora_salida": "19:00",
-          "operador": "Andexbus",
+          "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
-          "asientos_totales": 66,
-          "ocupacion_d3": 6,
-          "ocupacion_predicha": 33.7,
-          "ocupacion_predicha_pct": 51.1
+          "asientos_totales": 60,
+          "ocupacion_d3": 0,
+          "ocupacion_predicha": 38.8,
+          "ocupacion_predicha_pct": 64.7
         },
         {
           "hora_salida": "19:00",
@@ -32200,12 +32200,12 @@
         },
         {
           "hora_salida": "19:00",
-          "operador": "Allinbus",
+          "operador": "Andexbus",
           "tipo_bus": "BUS CAMA",
-          "asientos_totales": 60,
-          "ocupacion_d3": 9,
-          "ocupacion_predicha": 44.5,
-          "ocupacion_predicha_pct": 74.2
+          "asientos_totales": 66,
+          "ocupacion_d3": 6,
+          "ocupacion_predicha": 33.7,
+          "ocupacion_predicha_pct": 51.1
         },
         {
           "hora_salida": "19:15",
@@ -32215,15 +32215,6 @@
           "ocupacion_d3": 1,
           "ocupacion_predicha": 37.3,
           "ocupacion_predicha_pct": 62.2
-        },
-        {
-          "hora_salida": "19:30",
-          "operador": "ITTSABUS",
-          "tipo_bus": "Super Cama",
-          "asientos_totales": 32,
-          "ocupacion_d3": 5,
-          "ocupacion_predicha": 21.2,
-          "ocupacion_predicha_pct": 66.2
         },
         {
           "hora_salida": "19:30",
@@ -32245,6 +32236,24 @@
         },
         {
           "hora_salida": "19:30",
+          "operador": "ITTSABUS",
+          "tipo_bus": "Super Cama",
+          "asientos_totales": 32,
+          "ocupacion_d3": 5,
+          "ocupacion_predicha": 21.2,
+          "ocupacion_predicha_pct": 66.2
+        },
+        {
+          "hora_salida": "19:30",
+          "operador": "Turismo Cautivo",
+          "tipo_bus": "EJECUTIVO PLUS",
+          "asientos_totales": 50,
+          "ocupacion_d3": 6,
+          "ocupacion_predicha": 22.5,
+          "ocupacion_predicha_pct": 45.0
+        },
+        {
+          "hora_salida": "19:30",
           "operador": "Turismo Dias",
           "tipo_bus": "Oro",
           "asientos_totales": 43,
@@ -32260,15 +32269,6 @@
           "ocupacion_d3": 6,
           "ocupacion_predicha": 31.8,
           "ocupacion_predicha_pct": 48.2
-        },
-        {
-          "hora_salida": "19:30",
-          "operador": "Turismo Cautivo",
-          "tipo_bus": "EJECUTIVO PLUS",
-          "asientos_totales": 50,
-          "ocupacion_d3": 6,
-          "ocupacion_predicha": 22.5,
-          "ocupacion_predicha_pct": 45.0
         },
         {
           "hora_salida": "19:45",
@@ -32308,15 +32308,6 @@
         },
         {
           "hora_salida": "20:15",
-          "operador": "Allinbus",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 44,
-          "ocupacion_d3": 0,
-          "ocupacion_predicha": 26.9,
-          "ocupacion_predicha_pct": 61.1
-        },
-        {
-          "hora_salida": "20:15",
           "operador": "ITTSABUS",
           "tipo_bus": "Super Cama",
           "asientos_totales": 32,
@@ -32327,20 +32318,20 @@
         {
           "hora_salida": "20:15",
           "operador": "Allinbus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 44,
+          "ocupacion_d3": 0,
+          "ocupacion_predicha": 26.9,
+          "ocupacion_predicha_pct": 61.1
+        },
+        {
+          "hora_salida": "20:15",
+          "operador": "Allinbus",
           "tipo_bus": "GOLD",
           "asientos_totales": 43,
           "ocupacion_d3": 4,
           "ocupacion_predicha": 26.7,
           "ocupacion_predicha_pct": 62.1
-        },
-        {
-          "hora_salida": "20:30",
-          "operador": "Transportes Sagitario",
-          "tipo_bus": "EJECUTIVO PLUS",
-          "asientos_totales": 69,
-          "ocupacion_d3": 9,
-          "ocupacion_predicha": 21.8,
-          "ocupacion_predicha_pct": 31.5
         },
         {
           "hora_salida": "20:30",
@@ -32362,6 +32353,15 @@
         },
         {
           "hora_salida": "20:30",
+          "operador": "Transportes Sagitario",
+          "tipo_bus": "EJECUTIVO PLUS",
+          "asientos_totales": 69,
+          "ocupacion_d3": 9,
+          "ocupacion_predicha": 21.8,
+          "ocupacion_predicha_pct": 31.5
+        },
+        {
+          "hora_salida": "20:30",
           "operador": "Andexbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 66,
@@ -32371,21 +32371,21 @@
         },
         {
           "hora_salida": "20:45",
-          "operador": "Allinbus",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 60,
-          "ocupacion_d3": 4,
-          "ocupacion_predicha": 34.8,
-          "ocupacion_predicha_pct": 57.9
-        },
-        {
-          "hora_salida": "20:45",
           "operador": "Ronco Perú",
           "tipo_bus": "DOBLE VIP",
           "asientos_totales": 43,
           "ocupacion_d3": 0,
           "ocupacion_predicha": 10.4,
           "ocupacion_predicha_pct": 24.2
+        },
+        {
+          "hora_salida": "20:45",
+          "operador": "Allinbus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 60,
+          "ocupacion_d3": 4,
+          "ocupacion_predicha": 34.8,
+          "ocupacion_predicha_pct": 57.9
         },
         {
           "hora_salida": "20:45",
@@ -32401,9 +32401,9 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 0,
-          "ocupacion_predicha": 35.7,
-          "ocupacion_predicha_pct": 59.5
+          "ocupacion_d3": 4,
+          "ocupacion_predicha": 34.6,
+          "ocupacion_predicha_pct": 57.6
         },
         {
           "hora_salida": "21:15",
@@ -32418,10 +32418,10 @@
           "hora_salida": "21:45",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
-          "asientos_totales": 60,
-          "ocupacion_d3": 2,
-          "ocupacion_predicha": 32.5,
-          "ocupacion_predicha_pct": 54.1
+          "asientos_totales": 44,
+          "ocupacion_d3": 0,
+          "ocupacion_predicha": 25.3,
+          "ocupacion_predicha_pct": 57.6
         },
         {
           "hora_salida": "21:50",
@@ -32482,7 +32482,7 @@
     {
       "fecha_viaje": "2026-12-09",
       "n_servicios": 79,
-      "ocupacion_predicha_pct": 60.6,
+      "ocupacion_predicha_pct": 60.5,
       "dias_a_feriado": 0,
       "recomendacion": "Aumentar",
       "resumen": {
@@ -32498,19 +32498,19 @@
           "tipo_bus": "BUS CAMA",
           "n_servicios": 27,
           "asientos_totales": 1620,
-          "pasajeros_previstos": 1088.3,
-          "ocupacion_predicha_pct": 67.2,
+          "pasajeros_previstos": 1084.6,
+          "ocupacion_predicha_pct": 67.0,
           "delta_buses": 1,
-          "delta_continuo": 0.67,
+          "delta_continuo": 0.661,
           "etiqueta": "Aumentar",
           "delta_regla": -2,
-          "soporte": 0.705,
+          "soporte": 0.6951,
           "activaciones": {
             "R1_baja_lejos_reducir": 0.0,
             "R2_media_lejos_mantener": 0.0,
             "R3_alta_lejos_aumentar": 0.0,
-            "R4_baja_feriado_mantener": 0.295,
-            "R5_media_feriado_aumentar": 0.705,
+            "R4_baja_feriado_mantener": 0.3049,
+            "R5_media_feriado_aumentar": 0.6951,
             "R6_alta_feriado_urgente": 0.0
           },
           "decide": true
@@ -33092,21 +33092,21 @@
         },
         {
           "hora_salida": "15:00",
-          "operador": "Terramovil",
-          "tipo_bus": "TERRA PLUS",
-          "asientos_totales": 40,
-          "ocupacion_d3": 3,
-          "ocupacion_predicha": 27.3,
-          "ocupacion_predicha_pct": 68.2
-        },
-        {
-          "hora_salida": "15:00",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
           "ocupacion_d3": 3,
           "ocupacion_predicha": 45.3,
           "ocupacion_predicha_pct": 75.5
+        },
+        {
+          "hora_salida": "15:00",
+          "operador": "Terramovil",
+          "tipo_bus": "TERRA PLUS",
+          "asientos_totales": 40,
+          "ocupacion_d3": 3,
+          "ocupacion_predicha": 27.3,
+          "ocupacion_predicha_pct": 68.2
         },
         {
           "hora_salida": "15:30",
@@ -33119,12 +33119,12 @@
         },
         {
           "hora_salida": "16:00",
-          "operador": "Tours Rodriguez",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 63,
-          "ocupacion_d3": 3,
-          "ocupacion_predicha": 45.0,
-          "ocupacion_predicha_pct": 71.5
+          "operador": "Terramovil",
+          "tipo_bus": "TERRA PLUS",
+          "asientos_totales": 39,
+          "ocupacion_d3": 5,
+          "ocupacion_predicha": 27.6,
+          "ocupacion_predicha_pct": 70.9
         },
         {
           "hora_salida": "16:00",
@@ -33137,21 +33137,21 @@
         },
         {
           "hora_salida": "16:00",
+          "operador": "Tours Rodriguez",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 63,
+          "ocupacion_d3": 3,
+          "ocupacion_predicha": 45.0,
+          "ocupacion_predicha_pct": 71.5
+        },
+        {
+          "hora_salida": "16:00",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
           "ocupacion_d3": 9,
           "ocupacion_predicha": 51.3,
           "ocupacion_predicha_pct": 85.4
-        },
-        {
-          "hora_salida": "16:00",
-          "operador": "Terramovil",
-          "tipo_bus": "TERRA PLUS",
-          "asientos_totales": 39,
-          "ocupacion_d3": 5,
-          "ocupacion_predicha": 27.6,
-          "ocupacion_predicha_pct": 70.9
         },
         {
           "hora_salida": "16:15",
@@ -33164,21 +33164,21 @@
         },
         {
           "hora_salida": "16:30",
-          "operador": "Turismo Cautivo",
-          "tipo_bus": "MASTER",
-          "asientos_totales": 60,
-          "ocupacion_d3": 12,
-          "ocupacion_predicha": 43.2,
-          "ocupacion_predicha_pct": 72.0
-        },
-        {
-          "hora_salida": "16:30",
           "operador": "Ronco Perú",
           "tipo_bus": "COMERCIAL",
           "asientos_totales": 60,
           "ocupacion_d3": 2,
           "ocupacion_predicha": 33.0,
           "ocupacion_predicha_pct": 55.1
+        },
+        {
+          "hora_salida": "16:30",
+          "operador": "Turismo Cautivo",
+          "tipo_bus": "MASTER",
+          "asientos_totales": 60,
+          "ocupacion_d3": 12,
+          "ocupacion_predicha": 43.2,
+          "ocupacion_predicha_pct": 72.0
         },
         {
           "hora_salida": "16:45",
@@ -33197,15 +33197,6 @@
           "ocupacion_d3": 3,
           "ocupacion_predicha": 46.1,
           "ocupacion_predicha_pct": 76.8
-        },
-        {
-          "hora_salida": "17:00",
-          "operador": "Tours Rodriguez",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 63,
-          "ocupacion_d3": 3,
-          "ocupacion_predicha": 47.3,
-          "ocupacion_predicha_pct": 75.0
         },
         {
           "hora_salida": "17:00",
@@ -33235,6 +33226,15 @@
           "ocupacion_predicha_pct": 80.8
         },
         {
+          "hora_salida": "17:00",
+          "operador": "Tours Rodriguez",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 63,
+          "ocupacion_d3": 3,
+          "ocupacion_predicha": 47.3,
+          "ocupacion_predicha_pct": 75.0
+        },
+        {
           "hora_salida": "17:05",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
@@ -33242,33 +33242,6 @@
           "ocupacion_d3": 4,
           "ocupacion_predicha": 42.7,
           "ocupacion_predicha_pct": 71.1
-        },
-        {
-          "hora_salida": "17:30",
-          "operador": "Terramovil",
-          "tipo_bus": "TERRA PRIME",
-          "asientos_totales": 64,
-          "ocupacion_d3": 8,
-          "ocupacion_predicha": 30.7,
-          "ocupacion_predicha_pct": 47.9
-        },
-        {
-          "hora_salida": "17:30",
-          "operador": "Allinbus",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 60,
-          "ocupacion_d3": 9,
-          "ocupacion_predicha": 47.6,
-          "ocupacion_predicha_pct": 79.3
-        },
-        {
-          "hora_salida": "17:30",
-          "operador": "Turismo Cautivo",
-          "tipo_bus": "MASTER",
-          "asientos_totales": 60,
-          "ocupacion_d3": 7,
-          "ocupacion_predicha": 31.0,
-          "ocupacion_predicha_pct": 51.6
         },
         {
           "hora_salida": "17:30",
@@ -33281,12 +33254,39 @@
         },
         {
           "hora_salida": "17:30",
+          "operador": "Allinbus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 60,
+          "ocupacion_d3": 9,
+          "ocupacion_predicha": 47.6,
+          "ocupacion_predicha_pct": 79.3
+        },
+        {
+          "hora_salida": "17:30",
           "operador": "Transportes Sullana Express",
           "tipo_bus": "SUITE",
           "asientos_totales": 64,
           "ocupacion_d3": 4,
           "ocupacion_predicha": 28.6,
           "ocupacion_predicha_pct": 44.8
+        },
+        {
+          "hora_salida": "17:30",
+          "operador": "Terramovil",
+          "tipo_bus": "TERRA PRIME",
+          "asientos_totales": 64,
+          "ocupacion_d3": 8,
+          "ocupacion_predicha": 30.7,
+          "ocupacion_predicha_pct": 47.9
+        },
+        {
+          "hora_salida": "17:30",
+          "operador": "Turismo Cautivo",
+          "tipo_bus": "MASTER",
+          "asientos_totales": 60,
+          "ocupacion_d3": 7,
+          "ocupacion_predicha": 31.0,
+          "ocupacion_predicha_pct": 51.6
         },
         {
           "hora_salida": "17:30",
@@ -33305,6 +33305,15 @@
           "ocupacion_d3": 4,
           "ocupacion_predicha": 43.1,
           "ocupacion_predicha_pct": 71.8
+        },
+        {
+          "hora_salida": "18:00",
+          "operador": "Expreso Jireh",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 66,
+          "ocupacion_d3": 9,
+          "ocupacion_predicha": 35.8,
+          "ocupacion_predicha_pct": 54.2
         },
         {
           "hora_salida": "18:00",
@@ -33332,15 +33341,6 @@
           "ocupacion_d3": 10,
           "ocupacion_predicha": 25.6,
           "ocupacion_predicha_pct": 37.2
-        },
-        {
-          "hora_salida": "18:00",
-          "operador": "Expreso Jireh",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 66,
-          "ocupacion_d3": 9,
-          "ocupacion_predicha": 35.8,
-          "ocupacion_predicha_pct": 54.2
         },
         {
           "hora_salida": "18:00",
@@ -33380,24 +33380,6 @@
         },
         {
           "hora_salida": "18:30",
-          "operador": "Turismo Cautivo",
-          "tipo_bus": "PREMIUM",
-          "asientos_totales": 49,
-          "ocupacion_d3": 10,
-          "ocupacion_predicha": 27.4,
-          "ocupacion_predicha_pct": 55.9
-        },
-        {
-          "hora_salida": "18:30",
-          "operador": "Tours Rodriguez",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 63,
-          "ocupacion_d3": 3,
-          "ocupacion_predicha": 33.6,
-          "ocupacion_predicha_pct": 53.3
-        },
-        {
-          "hora_salida": "18:30",
           "operador": "Allinbus",
           "tipo_bus": "GOLD",
           "asientos_totales": 43,
@@ -33425,12 +33407,30 @@
         },
         {
           "hora_salida": "18:30",
+          "operador": "Tours Rodriguez",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 63,
+          "ocupacion_d3": 3,
+          "ocupacion_predicha": 33.6,
+          "ocupacion_predicha_pct": 53.3
+        },
+        {
+          "hora_salida": "18:30",
           "operador": "Transportes Chiclayo",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 52,
           "ocupacion_d3": 15,
           "ocupacion_predicha": 41.8,
           "ocupacion_predicha_pct": 80.3
+        },
+        {
+          "hora_salida": "18:30",
+          "operador": "Turismo Cautivo",
+          "tipo_bus": "PREMIUM",
+          "asientos_totales": 49,
+          "ocupacion_d3": 10,
+          "ocupacion_predicha": 27.4,
+          "ocupacion_predicha_pct": 55.9
         },
         {
           "hora_salida": "18:35",
@@ -33449,6 +33449,15 @@
           "ocupacion_d3": 5,
           "ocupacion_predicha": 39.9,
           "ocupacion_predicha_pct": 66.5
+        },
+        {
+          "hora_salida": "19:00",
+          "operador": "Allinbus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 60,
+          "ocupacion_d3": 8,
+          "ocupacion_predicha": 43.5,
+          "ocupacion_predicha_pct": 72.5
         },
         {
           "hora_salida": "19:00",
@@ -33478,15 +33487,6 @@
           "ocupacion_predicha_pct": 63.0
         },
         {
-          "hora_salida": "19:00",
-          "operador": "Allinbus",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 60,
-          "ocupacion_d3": 9,
-          "ocupacion_predicha": 45.6,
-          "ocupacion_predicha_pct": 76.0
-        },
-        {
           "hora_salida": "19:15",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
@@ -33494,6 +33494,51 @@
           "ocupacion_d3": 2,
           "ocupacion_predicha": 37.4,
           "ocupacion_predicha_pct": 62.3
+        },
+        {
+          "hora_salida": "19:30",
+          "operador": "ITTSABUS",
+          "tipo_bus": "Super Cama",
+          "asientos_totales": 32,
+          "ocupacion_d3": 10,
+          "ocupacion_predicha": 23.2,
+          "ocupacion_predicha_pct": 72.4
+        },
+        {
+          "hora_salida": "19:30",
+          "operador": "Transportes Sagitario",
+          "tipo_bus": "EJECUTIVO PLUS",
+          "asientos_totales": 69,
+          "ocupacion_d3": 10,
+          "ocupacion_predicha": 25.5,
+          "ocupacion_predicha_pct": 37.0
+        },
+        {
+          "hora_salida": "19:30",
+          "operador": "Sajybus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 60,
+          "ocupacion_d3": 6,
+          "ocupacion_predicha": 41.6,
+          "ocupacion_predicha_pct": 69.3
+        },
+        {
+          "hora_salida": "19:30",
+          "operador": "Allinbus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 60,
+          "ocupacion_d3": 1,
+          "ocupacion_predicha": 36.2,
+          "ocupacion_predicha_pct": 60.4
+        },
+        {
+          "hora_salida": "19:30",
+          "operador": "Andexbus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 66,
+          "ocupacion_d3": 6,
+          "ocupacion_predicha": 32.2,
+          "ocupacion_predicha_pct": 48.8
         },
         {
           "hora_salida": "19:30",
@@ -33514,49 +33559,13 @@
           "ocupacion_predicha_pct": 55.5
         },
         {
-          "hora_salida": "19:30",
+          "hora_salida": "19:45",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 1,
-          "ocupacion_predicha": 36.2,
-          "ocupacion_predicha_pct": 60.4
-        },
-        {
-          "hora_salida": "19:30",
-          "operador": "Transportes Sagitario",
-          "tipo_bus": "EJECUTIVO PLUS",
-          "asientos_totales": 69,
-          "ocupacion_d3": 10,
-          "ocupacion_predicha": 25.5,
-          "ocupacion_predicha_pct": 37.0
-        },
-        {
-          "hora_salida": "19:30",
-          "operador": "Andexbus",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 66,
-          "ocupacion_d3": 6,
-          "ocupacion_predicha": 32.2,
-          "ocupacion_predicha_pct": 48.8
-        },
-        {
-          "hora_salida": "19:30",
-          "operador": "Sajybus",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 60,
-          "ocupacion_d3": 6,
-          "ocupacion_predicha": 41.6,
-          "ocupacion_predicha_pct": 69.3
-        },
-        {
-          "hora_salida": "19:30",
-          "operador": "ITTSABUS",
-          "tipo_bus": "Super Cama",
-          "asientos_totales": 32,
-          "ocupacion_d3": 10,
-          "ocupacion_predicha": 23.2,
-          "ocupacion_predicha_pct": 72.4
+          "ocupacion_d3": 8,
+          "ocupacion_predicha": 42.1,
+          "ocupacion_predicha_pct": 70.2
         },
         {
           "hora_salida": "19:45",
@@ -33566,15 +33575,6 @@
           "ocupacion_d3": 5,
           "ocupacion_predicha": 24.0,
           "ocupacion_predicha_pct": 54.6
-        },
-        {
-          "hora_salida": "19:45",
-          "operador": "Allinbus",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 60,
-          "ocupacion_d3": 8,
-          "ocupacion_predicha": 42.1,
-          "ocupacion_predicha_pct": 70.2
         },
         {
           "hora_salida": "20:00",
@@ -33605,21 +33605,21 @@
         },
         {
           "hora_salida": "20:15",
-          "operador": "Allinbus",
-          "tipo_bus": "GOLD",
-          "asientos_totales": 43,
-          "ocupacion_d3": 8,
-          "ocupacion_predicha": 31.0,
-          "ocupacion_predicha_pct": 72.1
-        },
-        {
-          "hora_salida": "20:15",
           "operador": "ITTSABUS",
           "tipo_bus": "Super Cama",
           "asientos_totales": 32,
           "ocupacion_d3": 8,
           "ocupacion_predicha": 22.8,
           "ocupacion_predicha_pct": 71.4
+        },
+        {
+          "hora_salida": "20:15",
+          "operador": "Allinbus",
+          "tipo_bus": "GOLD",
+          "asientos_totales": 43,
+          "ocupacion_d3": 8,
+          "ocupacion_predicha": 31.0,
+          "ocupacion_predicha_pct": 72.1
         },
         {
           "hora_salida": "20:30",
@@ -33689,9 +33689,9 @@
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
-          "ocupacion_d3": 0,
-          "ocupacion_predicha": 36.6,
-          "ocupacion_predicha_pct": 60.9
+          "ocupacion_d3": 1,
+          "ocupacion_predicha": 35.0,
+          "ocupacion_predicha_pct": 58.3
         },
         {
           "hora_salida": "21:15",
@@ -33777,16 +33777,16 @@
           "tipo_bus": "BUS CAMA",
           "n_servicios": 28,
           "asientos_totales": 1632,
-          "pasajeros_previstos": 1096.4,
-          "ocupacion_predicha_pct": 67.2,
+          "pasajeros_previstos": 1095.4,
+          "ocupacion_predicha_pct": 67.1,
           "delta_buses": 0,
-          "delta_continuo": -0.33,
+          "delta_continuo": -0.333,
           "etiqueta": "Mantener",
           "delta_regla": -2,
-          "soporte": 0.705,
+          "soporte": 0.7023,
           "activaciones": {
-            "R1_baja_lejos_reducir": 0.295,
-            "R2_media_lejos_mantener": 0.705,
+            "R1_baja_lejos_reducir": 0.2977,
+            "R2_media_lejos_mantener": 0.7023,
             "R3_alta_lejos_aumentar": 0.0,
             "R4_baja_feriado_mantener": 0.0,
             "R5_media_feriado_aumentar": 0.0,
@@ -34353,21 +34353,21 @@
         },
         {
           "hora_salida": "14:30",
-          "operador": "Ronco Perú",
-          "tipo_bus": "COMERCIAL",
-          "asientos_totales": 60,
-          "ocupacion_d3": 3,
-          "ocupacion_predicha": 34.3,
-          "ocupacion_predicha_pct": 57.2
-        },
-        {
-          "hora_salida": "14:30",
           "operador": "Turismo Tacna Internacional",
           "tipo_bus": "King Service",
           "asientos_totales": 49,
           "ocupacion_d3": 9,
           "ocupacion_predicha": 32.1,
           "ocupacion_predicha_pct": 65.5
+        },
+        {
+          "hora_salida": "14:30",
+          "operador": "Ronco Perú",
+          "tipo_bus": "COMERCIAL",
+          "asientos_totales": 60,
+          "ocupacion_d3": 3,
+          "ocupacion_predicha": 34.3,
+          "ocupacion_predicha_pct": 57.2
         },
         {
           "hora_salida": "15:00",
@@ -34398,21 +34398,21 @@
         },
         {
           "hora_salida": "16:00",
-          "operador": "Terramovil",
-          "tipo_bus": "TERRA PLUS",
-          "asientos_totales": 39,
-          "ocupacion_d3": 3,
-          "ocupacion_predicha": 28.7,
-          "ocupacion_predicha_pct": 73.6
-        },
-        {
-          "hora_salida": "16:00",
           "operador": "Tours Rodriguez",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 63,
           "ocupacion_d3": 3,
           "ocupacion_predicha": 45.3,
           "ocupacion_predicha_pct": 72.0
+        },
+        {
+          "hora_salida": "16:00",
+          "operador": "Terramovil",
+          "tipo_bus": "TERRA PLUS",
+          "asientos_totales": 39,
+          "ocupacion_d3": 3,
+          "ocupacion_predicha": 28.7,
+          "ocupacion_predicha_pct": 73.6
         },
         {
           "hora_salida": "16:00",
@@ -34497,21 +34497,21 @@
         },
         {
           "hora_salida": "17:00",
-          "operador": "Tours Rodriguez",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 63,
-          "ocupacion_d3": 3,
-          "ocupacion_predicha": 47.6,
-          "ocupacion_predicha_pct": 75.6
-        },
-        {
-          "hora_salida": "17:00",
           "operador": "Turismo Cautivo",
           "tipo_bus": "MASTER",
           "asientos_totales": 60,
           "ocupacion_d3": 5,
           "ocupacion_predicha": 36.2,
           "ocupacion_predicha_pct": 60.3
+        },
+        {
+          "hora_salida": "17:00",
+          "operador": "Tours Rodriguez",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 63,
+          "ocupacion_d3": 3,
+          "ocupacion_predicha": 47.6,
+          "ocupacion_predicha_pct": 75.6
         },
         {
           "hora_salida": "17:05",
@@ -34524,15 +34524,6 @@
         },
         {
           "hora_salida": "17:30",
-          "operador": "Turismo Cautivo",
-          "tipo_bus": "MASTER",
-          "asientos_totales": 60,
-          "ocupacion_d3": 13,
-          "ocupacion_predicha": 39.3,
-          "ocupacion_predicha_pct": 65.6
-        },
-        {
-          "hora_salida": "17:30",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
@@ -34542,12 +34533,12 @@
         },
         {
           "hora_salida": "17:30",
-          "operador": "Terramovil",
-          "tipo_bus": "TERRA PRIME",
-          "asientos_totales": 64,
-          "ocupacion_d3": 8,
-          "ocupacion_predicha": 32.0,
-          "ocupacion_predicha_pct": 50.0
+          "operador": "Sajybus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 60,
+          "ocupacion_d3": 11,
+          "ocupacion_predicha": 53.6,
+          "ocupacion_predicha_pct": 89.3
         },
         {
           "hora_salida": "17:30",
@@ -34560,12 +34551,21 @@
         },
         {
           "hora_salida": "17:30",
-          "operador": "Sajybus",
-          "tipo_bus": "BUS CAMA",
+          "operador": "Terramovil",
+          "tipo_bus": "TERRA PRIME",
+          "asientos_totales": 64,
+          "ocupacion_d3": 8,
+          "ocupacion_predicha": 32.0,
+          "ocupacion_predicha_pct": 50.0
+        },
+        {
+          "hora_salida": "17:30",
+          "operador": "Turismo Cautivo",
+          "tipo_bus": "MASTER",
           "asientos_totales": 60,
-          "ocupacion_d3": 11,
-          "ocupacion_predicha": 53.6,
-          "ocupacion_predicha_pct": 89.3
+          "ocupacion_d3": 13,
+          "ocupacion_predicha": 39.3,
+          "ocupacion_predicha_pct": 65.6
         },
         {
           "hora_salida": "17:45",
@@ -34575,15 +34575,6 @@
           "ocupacion_d3": 3,
           "ocupacion_predicha": 42.3,
           "ocupacion_predicha_pct": 70.5
-        },
-        {
-          "hora_salida": "18:00",
-          "operador": "Allinbus",
-          "tipo_bus": "GOLD",
-          "asientos_totales": 43,
-          "ocupacion_d3": 5,
-          "ocupacion_predicha": 26.8,
-          "ocupacion_predicha_pct": 62.2
         },
         {
           "hora_salida": "18:00",
@@ -34605,6 +34596,15 @@
         },
         {
           "hora_salida": "18:00",
+          "operador": "Expreso Jireh",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 66,
+          "ocupacion_d3": 14,
+          "ocupacion_predicha": 41.8,
+          "ocupacion_predicha_pct": 63.3
+        },
+        {
+          "hora_salida": "18:00",
           "operador": "Transportes Sagitario",
           "tipo_bus": "EJECUTIVO PLUS",
           "asientos_totales": 69,
@@ -34614,12 +34614,12 @@
         },
         {
           "hora_salida": "18:00",
-          "operador": "Expreso Jireh",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 66,
-          "ocupacion_d3": 14,
-          "ocupacion_predicha": 41.8,
-          "ocupacion_predicha_pct": 63.3
+          "operador": "Allinbus",
+          "tipo_bus": "GOLD",
+          "asientos_totales": 43,
+          "ocupacion_d3": 5,
+          "ocupacion_predicha": 26.8,
+          "ocupacion_predicha_pct": 62.2
         },
         {
           "hora_salida": "18:15",
@@ -34641,12 +34641,48 @@
         },
         {
           "hora_salida": "18:30",
+          "operador": "Turismo Cautivo",
+          "tipo_bus": "PREMIUM",
+          "asientos_totales": 49,
+          "ocupacion_d3": 18,
+          "ocupacion_predicha": 33.1,
+          "ocupacion_predicha_pct": 67.6
+        },
+        {
+          "hora_salida": "18:30",
+          "operador": "ITTSABUS",
+          "tipo_bus": "Super Cama",
+          "asientos_totales": 32,
+          "ocupacion_d3": 8,
+          "ocupacion_predicha": 21.2,
+          "ocupacion_predicha_pct": 66.4
+        },
+        {
+          "hora_salida": "18:30",
+          "operador": "Linea",
+          "tipo_bus": "ECONOMICO",
+          "asientos_totales": 22,
+          "ocupacion_d3": 9,
+          "ocupacion_predicha": 19.7,
+          "ocupacion_predicha_pct": 89.7
+        },
+        {
+          "hora_salida": "18:30",
           "operador": "Allinbus",
           "tipo_bus": "GOLD",
           "asientos_totales": 43,
           "ocupacion_d3": 3,
           "ocupacion_predicha": 25.2,
           "ocupacion_predicha_pct": 58.5
+        },
+        {
+          "hora_salida": "18:30",
+          "operador": "Transportes Chiclayo",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 52,
+          "ocupacion_d3": 13,
+          "ocupacion_predicha": 41.8,
+          "ocupacion_predicha_pct": 80.4
         },
         {
           "hora_salida": "18:30",
@@ -34665,42 +34701,6 @@
           "ocupacion_d3": 7,
           "ocupacion_predicha": 39.2,
           "ocupacion_predicha_pct": 65.4
-        },
-        {
-          "hora_salida": "18:30",
-          "operador": "Linea",
-          "tipo_bus": "ECONOMICO",
-          "asientos_totales": 22,
-          "ocupacion_d3": 9,
-          "ocupacion_predicha": 19.7,
-          "ocupacion_predicha_pct": 89.7
-        },
-        {
-          "hora_salida": "18:30",
-          "operador": "ITTSABUS",
-          "tipo_bus": "Super Cama",
-          "asientos_totales": 32,
-          "ocupacion_d3": 8,
-          "ocupacion_predicha": 21.2,
-          "ocupacion_predicha_pct": 66.4
-        },
-        {
-          "hora_salida": "18:30",
-          "operador": "Turismo Cautivo",
-          "tipo_bus": "PREMIUM",
-          "asientos_totales": 49,
-          "ocupacion_d3": 18,
-          "ocupacion_predicha": 33.1,
-          "ocupacion_predicha_pct": 67.6
-        },
-        {
-          "hora_salida": "18:30",
-          "operador": "Transportes Chiclayo",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 52,
-          "ocupacion_d3": 13,
-          "ocupacion_predicha": 41.8,
-          "ocupacion_predicha_pct": 80.4
         },
         {
           "hora_salida": "18:35",
@@ -34731,6 +34731,15 @@
         },
         {
           "hora_salida": "19:00",
+          "operador": "America Express",
+          "tipo_bus": "Premium Plus",
+          "asientos_totales": 43,
+          "ocupacion_d3": 10,
+          "ocupacion_predicha": 32.2,
+          "ocupacion_predicha_pct": 75.0
+        },
+        {
+          "hora_salida": "19:00",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
@@ -34748,15 +34757,6 @@
           "ocupacion_predicha_pct": 54.0
         },
         {
-          "hora_salida": "19:00",
-          "operador": "America Express",
-          "tipo_bus": "Premium Plus",
-          "asientos_totales": 43,
-          "ocupacion_d3": 10,
-          "ocupacion_predicha": 32.2,
-          "ocupacion_predicha_pct": 75.0
-        },
-        {
           "hora_salida": "19:15",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
@@ -34767,12 +34767,12 @@
         },
         {
           "hora_salida": "19:30",
-          "operador": "ITTSABUS",
-          "tipo_bus": "Super Cama",
-          "asientos_totales": 32,
-          "ocupacion_d3": 4,
-          "ocupacion_predicha": 19.4,
-          "ocupacion_predicha_pct": 60.5
+          "operador": "Sajybus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 60,
+          "ocupacion_d3": 10,
+          "ocupacion_predicha": 48.7,
+          "ocupacion_predicha_pct": 81.1
         },
         {
           "hora_salida": "19:30",
@@ -34785,12 +34785,12 @@
         },
         {
           "hora_salida": "19:30",
-          "operador": "Andexbus",
+          "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
-          "asientos_totales": 66,
-          "ocupacion_d3": 6,
-          "ocupacion_predicha": 33.9,
-          "ocupacion_predicha_pct": 51.4
+          "asientos_totales": 60,
+          "ocupacion_d3": 2,
+          "ocupacion_predicha": 36.9,
+          "ocupacion_predicha_pct": 61.4
         },
         {
           "hora_salida": "19:30",
@@ -34803,12 +34803,21 @@
         },
         {
           "hora_salida": "19:30",
-          "operador": "Allinbus",
+          "operador": "Andexbus",
           "tipo_bus": "BUS CAMA",
-          "asientos_totales": 60,
+          "asientos_totales": 66,
+          "ocupacion_d3": 6,
+          "ocupacion_predicha": 33.9,
+          "ocupacion_predicha_pct": 51.4
+        },
+        {
+          "hora_salida": "19:30",
+          "operador": "ITTSABUS",
+          "tipo_bus": "Super Cama",
+          "asientos_totales": 32,
           "ocupacion_d3": 4,
-          "ocupacion_predicha": 37.9,
-          "ocupacion_predicha_pct": 63.1
+          "ocupacion_predicha": 19.4,
+          "ocupacion_predicha_pct": 60.5
         },
         {
           "hora_salida": "19:30",
@@ -34820,13 +34829,13 @@
           "ocupacion_predicha_pct": 60.0
         },
         {
-          "hora_salida": "19:30",
-          "operador": "Sajybus",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 60,
-          "ocupacion_d3": 10,
-          "ocupacion_predicha": 48.7,
-          "ocupacion_predicha_pct": 81.1
+          "hora_salida": "19:45",
+          "operador": "Turismo Cautivo",
+          "tipo_bus": "EJECUTIVO VIP",
+          "asientos_totales": 44,
+          "ocupacion_d3": 3,
+          "ocupacion_predicha": 22.0,
+          "ocupacion_predicha_pct": 50.1
         },
         {
           "hora_salida": "19:45",
@@ -34836,15 +34845,6 @@
           "ocupacion_d3": 6,
           "ocupacion_predicha": 38.5,
           "ocupacion_predicha_pct": 64.1
-        },
-        {
-          "hora_salida": "19:45",
-          "operador": "Turismo Cautivo",
-          "tipo_bus": "EJECUTIVO VIP",
-          "asientos_totales": 44,
-          "ocupacion_d3": 3,
-          "ocupacion_predicha": 22.0,
-          "ocupacion_predicha_pct": 50.1
         },
         {
           "hora_salida": "20:00",
@@ -34876,20 +34876,20 @@
         {
           "hora_salida": "20:15",
           "operador": "Allinbus",
-          "tipo_bus": "BUS CAMA",
-          "asientos_totales": 44,
-          "ocupacion_d3": 1,
-          "ocupacion_predicha": 24.5,
-          "ocupacion_predicha_pct": 55.8
-        },
-        {
-          "hora_salida": "20:15",
-          "operador": "Allinbus",
           "tipo_bus": "GOLD",
           "asientos_totales": 43,
           "ocupacion_d3": 5,
           "ocupacion_predicha": 27.9,
           "ocupacion_predicha_pct": 64.8
+        },
+        {
+          "hora_salida": "20:15",
+          "operador": "Allinbus",
+          "tipo_bus": "BUS CAMA",
+          "asientos_totales": 44,
+          "ocupacion_d3": 1,
+          "ocupacion_predicha": 24.5,
+          "ocupacion_predicha_pct": 55.8
         },
         {
           "hora_salida": "20:30",
@@ -34911,21 +34911,21 @@
         },
         {
           "hora_salida": "20:30",
-          "operador": "Turismo Cautivo",
-          "tipo_bus": "MASTER",
-          "asientos_totales": 60,
-          "ocupacion_d3": 7,
-          "ocupacion_predicha": 27.7,
-          "ocupacion_predicha_pct": 46.2
-        },
-        {
-          "hora_salida": "20:30",
           "operador": "Allinbus",
           "tipo_bus": "BUS CAMA",
           "asientos_totales": 60,
           "ocupacion_d3": 7,
           "ocupacion_predicha": 41.0,
           "ocupacion_predicha_pct": 68.4
+        },
+        {
+          "hora_salida": "20:30",
+          "operador": "Turismo Cautivo",
+          "tipo_bus": "MASTER",
+          "asientos_totales": 60,
+          "ocupacion_d3": 7,
+          "ocupacion_predicha": 27.7,
+          "ocupacion_predicha_pct": 46.2
         },
         {
           "hora_salida": "20:45",
@@ -35034,6 +35034,64 @@
           "ocupacion_d3": 1,
           "ocupacion_predicha": 23.8,
           "ocupacion_predicha_pct": 54.0
+        }
+      ]
+    },
+    {
+      "fecha_viaje": "2026-12-11",
+      "n_servicios": 2,
+      "ocupacion_predicha_pct": 61.9,
+      "dias_a_feriado": -5,
+      "recomendacion": "Sin grupos con 3+ servicios",
+      "resumen": {
+        "aumentar": 0,
+        "mantener": 0,
+        "reducir": 0,
+        "grupos_decisorios": 0,
+        "grupos": 1
+      },
+      "grupos": [
+        {
+          "operador": "Turismo Tacna Internacional",
+          "tipo_bus": "King Service",
+          "n_servicios": 2,
+          "asientos_totales": 98,
+          "pasajeros_previstos": 60.7,
+          "ocupacion_predicha_pct": 61.9,
+          "delta_buses": -1,
+          "delta_continuo": -0.52,
+          "etiqueta": "Reducir",
+          "delta_regla": 0,
+          "soporte": 0.5247,
+          "activaciones": {
+            "R1_baja_lejos_reducir": 0.5247,
+            "R2_media_lejos_mantener": 0.4753,
+            "R3_alta_lejos_aumentar": 0.0,
+            "R4_baja_feriado_mantener": 0.0,
+            "R5_media_feriado_aumentar": 0.0,
+            "R6_alta_feriado_urgente": 0.0
+          },
+          "decide": false
+        }
+      ],
+      "servicios": [
+        {
+          "hora_salida": "08:00",
+          "operador": "Turismo Tacna Internacional",
+          "tipo_bus": "King Service",
+          "asientos_totales": 49,
+          "ocupacion_d3": 9,
+          "ocupacion_predicha": 30.5,
+          "ocupacion_predicha_pct": 62.2
+        },
+        {
+          "hora_salida": "12:00",
+          "operador": "Turismo Tacna Internacional",
+          "tipo_bus": "King Service",
+          "asientos_totales": 49,
+          "ocupacion_d3": 9,
+          "ocupacion_predicha": 30.2,
+          "ocupacion_predicha_pct": 61.6
         }
       ]
     }
