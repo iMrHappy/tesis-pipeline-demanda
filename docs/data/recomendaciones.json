@@ -1,6 +1,6 @@
 {
   "version_esquema": 3,
-  "generado_en": "2026-12-08",
+  "generado_en": "2026-12-09",
   "modelo": "XGBoost",
   "entrenado_en": "2026-11-09T18:16:41-05:00",
   "horizonte": "D+3",
