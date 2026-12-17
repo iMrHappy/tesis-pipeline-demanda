@@ -529,10 +529,10 @@
       "n_servicios": 73,
       "asientos_totales": 4082,
       "pasajeros_previstos": 2500,
-      "pasajeros_reales": 1050,
+      "pasajeros_reales": 1057,
       "ocupacion_predicha_pct": 61.2,
-      "ocupacion_real_pct": 25.7,
-      "mae_dia": 19.86,
+      "ocupacion_real_pct": 25.9,
+      "mae_dia": 19.77,
       "grupos_decisorios": 7,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -545,9 +545,9 @@
           "n_servicios": 27,
           "asientos_totales": 1572,
           "pasajeros_previstos": 1060,
-          "pasajeros_reales": 446,
+          "pasajeros_reales": 453,
           "ocupacion_predicha_pct": 67.4,
-          "ocupacion_real_pct": 28.4,
+          "ocupacion_real_pct": 28.8,
           "delta_buses": 0,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -1729,9 +1729,9 @@
           "ocupacion_d3": 4,
           "ocupacion_predicha": 36,
           "ocupacion_predicha_pct": 60.0,
-          "ocupacion_real": 6,
-          "ocupacion_real_pct": 10.0,
-          "error_abs": 30
+          "ocupacion_real": 13,
+          "ocupacion_real_pct": 21.7,
+          "error_abs": 23
         },
         {
           "hora_salida": "21:15",
@@ -1824,10 +1824,10 @@
       "n_servicios": 69,
       "asientos_totales": 3907,
       "pasajeros_previstos": 2387,
-      "pasajeros_reales": 995,
+      "pasajeros_reales": 999,
       "ocupacion_predicha_pct": 61.1,
-      "ocupacion_real_pct": 25.5,
-      "mae_dia": 20.61,
+      "ocupacion_real_pct": 25.6,
+      "mae_dia": 20.55,
       "grupos_decisorios": 6,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -1840,9 +1840,9 @@
           "n_servicios": 27,
           "asientos_totales": 1620,
           "pasajeros_previstos": 1086,
-          "pasajeros_reales": 353,
+          "pasajeros_reales": 357,
           "ocupacion_predicha_pct": 67.0,
-          "ocupacion_real_pct": 21.8,
+          "ocupacion_real_pct": 22.0,
           "delta_buses": 1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -2424,9 +2424,9 @@
           "ocupacion_d3": 9,
           "ocupacion_predicha": 48,
           "ocupacion_predicha_pct": 80.0,
-          "ocupacion_real": 14,
-          "ocupacion_real_pct": 23.3,
-          "error_abs": 34
+          "ocupacion_real": 15,
+          "ocupacion_real_pct": 25.0,
+          "error_abs": 33
         },
         {
           "hora_salida": "17:30",
@@ -2928,9 +2928,9 @@
           "ocupacion_d3": 0,
           "ocupacion_predicha": 37,
           "ocupacion_predicha_pct": 61.7,
-          "ocupacion_real": 6,
-          "ocupacion_real_pct": 10.0,
-          "error_abs": 31
+          "ocupacion_real": 9,
+          "ocupacion_real_pct": 15.0,
+          "error_abs": 28
         },
         {
           "hora_salida": "21:15",
@@ -3023,10 +3023,10 @@
       "n_servicios": 74,
       "asientos_totales": 4143,
       "pasajeros_previstos": 2415,
-      "pasajeros_reales": 701,
+      "pasajeros_reales": 708,
       "ocupacion_predicha_pct": 58.3,
-      "ocupacion_real_pct": 16.9,
-      "mae_dia": 23.16,
+      "ocupacion_real_pct": 17.1,
+      "mae_dia": 23.07,
       "grupos_decisorios": 8,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -3039,9 +3039,9 @@
           "n_servicios": 28,
           "asientos_totales": 1648,
           "pasajeros_previstos": 1076,
-          "pasajeros_reales": 205,
+          "pasajeros_reales": 214,
           "ocupacion_predicha_pct": 65.3,
-          "ocupacion_real_pct": 12.4,
+          "ocupacion_real_pct": 13.0,
           "delta_buses": 1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -3231,9 +3231,9 @@
           "n_servicios": 2,
           "asientos_totales": 134,
           "pasajeros_previstos": 63,
-          "pasajeros_reales": 24,
+          "pasajeros_reales": 22,
           "ocupacion_predicha_pct": 47.0,
-          "ocupacion_real_pct": 17.9,
+          "ocupacion_real_pct": 16.4,
           "delta_buses": 0,
           "delta_regla": 0,
           "delta_correcto": -1,
@@ -3703,9 +3703,9 @@
           "ocupacion_d3": 0,
           "ocupacion_predicha": 43,
           "ocupacion_predicha_pct": 71.7,
-          "ocupacion_real": 11,
-          "ocupacion_real_pct": 18.3,
-          "error_abs": 32
+          "ocupacion_real": 13,
+          "ocupacion_real_pct": 21.7,
+          "error_abs": 30
         },
         {
           "hora_salida": "17:30",
@@ -3799,9 +3799,9 @@
           "ocupacion_d3": 6,
           "ocupacion_predicha": 27,
           "ocupacion_predicha_pct": 45.0,
-          "ocupacion_real": 12,
-          "ocupacion_real_pct": 20.0,
-          "error_abs": 15
+          "ocupacion_real": 10,
+          "ocupacion_real_pct": 16.7,
+          "error_abs": 17
         },
         {
           "hora_salida": "18:15",
@@ -4027,9 +4027,9 @@
           "ocupacion_d3": 2,
           "ocupacion_predicha": 37,
           "ocupacion_predicha_pct": 61.7,
-          "ocupacion_real": 3,
-          "ocupacion_real_pct": 5.0,
-          "error_abs": 34
+          "ocupacion_real": 10,
+          "ocupacion_real_pct": 16.7,
+          "error_abs": 27
         },
         {
           "hora_salida": "19:30",
@@ -4314,10 +4314,10 @@
       "n_servicios": 44,
       "asientos_totales": 2396,
       "pasajeros_previstos": 1052,
-      "pasajeros_reales": 911,
+      "pasajeros_reales": 913,
       "ocupacion_predicha_pct": 43.9,
-      "ocupacion_real_pct": 38.0,
-      "mae_dia": 9.89,
+      "ocupacion_real_pct": 38.1,
+      "mae_dia": 9.57,
       "grupos_decisorios": 4,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -4330,9 +4330,9 @@
           "n_servicios": 19,
           "asientos_totales": 1140,
           "pasajeros_previstos": 500,
-          "pasajeros_reales": 343,
+          "pasajeros_reales": 345,
           "ocupacion_predicha_pct": 43.9,
-          "ocupacion_real_pct": 30.1,
+          "ocupacion_real_pct": 30.3,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -4770,9 +4770,9 @@
           "ocupacion_d3": 2,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
-          "ocupacion_real": 34,
-          "ocupacion_real_pct": 56.7,
-          "error_abs": 8
+          "ocupacion_real": 27,
+          "ocupacion_real_pct": 45.0,
+          "error_abs": 1
         },
         {
           "hora_salida": "19:00",
@@ -4830,9 +4830,9 @@
           "ocupacion_d3": 0,
           "ocupacion_predicha": 25,
           "ocupacion_predicha_pct": 41.7,
-          "ocupacion_real": 6,
-          "ocupacion_real_pct": 10.0,
-          "error_abs": 19
+          "ocupacion_real": 26,
+          "ocupacion_real_pct": 43.3,
+          "error_abs": 1
         },
         {
           "hora_salida": "19:30",
@@ -5022,9 +5022,9 @@
           "ocupacion_d3": 2,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
-          "ocupacion_real": 14,
-          "ocupacion_real_pct": 23.3,
-          "error_abs": 12
+          "ocupacion_real": 7,
+          "ocupacion_real_pct": 11.7,
+          "error_abs": 19
         },
         {
           "hora_salida": "21:15",
@@ -5046,9 +5046,9 @@
           "ocupacion_d3": 0,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
-          "ocupacion_real": 13,
-          "ocupacion_real_pct": 21.7,
-          "error_abs": 13
+          "ocupacion_real": 6,
+          "ocupacion_real_pct": 10.0,
+          "error_abs": 20
         },
         {
           "hora_salida": "21:50",
@@ -5106,9 +5106,9 @@
           "ocupacion_d3": 7,
           "ocupacion_predicha": 33,
           "ocupacion_predicha_pct": 55.0,
-          "ocupacion_real": 9,
-          "ocupacion_real_pct": 15.0,
-          "error_abs": 24
+          "ocupacion_real": 12,
+          "ocupacion_real_pct": 20.0,
+          "error_abs": 21
         }
       ]
     },
@@ -5117,12 +5117,12 @@
       "n_servicios": 24,
       "asientos_totales": 1338,
       "pasajeros_previstos": 616,
-      "pasajeros_reales": 775,
+      "pasajeros_reales": 785,
       "ocupacion_predicha_pct": 46.0,
-      "ocupacion_real_pct": 57.9,
-      "mae_dia": 10.46,
+      "ocupacion_real_pct": 58.7,
+      "mae_dia": 10.88,
       "grupos_decisorios": 1,
-      "aciertos_decisorios": 0,
+      "aciertos_decisorios": 1,
       "origen_pred": {
         "emitida": 24
       },
@@ -5133,13 +5133,13 @@
           "n_servicios": 7,
           "asientos_totales": 420,
           "pasajeros_previstos": 211,
-          "pasajeros_reales": 248,
+          "pasajeros_reales": 258,
           "ocupacion_predicha_pct": 50.2,
-          "ocupacion_real_pct": 59.0,
+          "ocupacion_real_pct": 61.4,
           "delta_buses": -1,
           "delta_regla": -2,
-          "delta_correcto": -2,
-          "error_decision": 1,
+          "delta_correcto": -1,
+          "error_decision": 0,
           "etiqueta": "Reducir",
           "decide": true
         },
@@ -5557,9 +5557,9 @@
           "ocupacion_d3": 0,
           "ocupacion_predicha": 24,
           "ocupacion_predicha_pct": 40.0,
-          "ocupacion_real": 17,
-          "ocupacion_real_pct": 28.3,
-          "error_abs": 7
+          "ocupacion_real": 34,
+          "ocupacion_real_pct": 56.7,
+          "error_abs": 10
         },
         {
           "hora_salida": "19:00",
@@ -5629,9 +5629,9 @@
           "ocupacion_d3": 0,
           "ocupacion_predicha": 36,
           "ocupacion_predicha_pct": 60.0,
-          "ocupacion_real": 34,
-          "ocupacion_real_pct": 56.7,
-          "error_abs": 2
+          "ocupacion_real": 27,
+          "ocupacion_real_pct": 45.0,
+          "error_abs": 9
         },
         {
           "hora_salida": "19:30",
@@ -5711,10 +5711,10 @@
       "n_servicios": 65,
       "asientos_totales": 3576,
       "pasajeros_previstos": 2058,
-      "pasajeros_reales": 1414,
+      "pasajeros_reales": 1434,
       "ocupacion_predicha_pct": 57.6,
-      "ocupacion_real_pct": 39.5,
-      "mae_dia": 10.89,
+      "ocupacion_real_pct": 40.1,
+      "mae_dia": 10.58,
       "grupos_decisorios": 6,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -5727,9 +5727,9 @@
           "n_servicios": 26,
           "asientos_totales": 1512,
           "pasajeros_previstos": 915,
-          "pasajeros_reales": 586,
+          "pasajeros_reales": 604,
           "ocupacion_predicha_pct": 60.5,
-          "ocupacion_real_pct": 38.8,
+          "ocupacion_real_pct": 39.9,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -5743,9 +5743,9 @@
           "n_servicios": 7,
           "asientos_totales": 420,
           "pasajeros_previstos": 180,
-          "pasajeros_reales": 96,
+          "pasajeros_reales": 98,
           "ocupacion_predicha_pct": 42.9,
-          "ocupacion_real_pct": 22.9,
+          "ocupacion_real_pct": 23.3,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -6227,9 +6227,9 @@
           "ocupacion_d3": 1,
           "ocupacion_predicha": 38,
           "ocupacion_predicha_pct": 63.3,
-          "ocupacion_real": 16,
-          "ocupacion_real_pct": 26.7,
-          "error_abs": 22
+          "ocupacion_real": 21,
+          "ocupacion_real_pct": 35.0,
+          "error_abs": 17
         },
         {
           "hora_salida": "17:30",
@@ -6311,9 +6311,9 @@
           "ocupacion_d3": 2,
           "ocupacion_predicha": 21,
           "ocupacion_predicha_pct": 35.0,
-          "ocupacion_real": 16,
-          "ocupacion_real_pct": 26.7,
-          "error_abs": 5
+          "ocupacion_real": 18,
+          "ocupacion_real_pct": 30.0,
+          "error_abs": 3
         },
         {
           "hora_salida": "18:30",
@@ -6467,9 +6467,9 @@
           "ocupacion_d3": 1,
           "ocupacion_predicha": 35,
           "ocupacion_predicha_pct": 58.3,
-          "ocupacion_real": 16,
-          "ocupacion_real_pct": 26.7,
-          "error_abs": 19
+          "ocupacion_real": 21,
+          "ocupacion_real_pct": 35.0,
+          "error_abs": 14
         },
         {
           "hora_salida": "19:15",
@@ -6719,9 +6719,9 @@
           "ocupacion_d3": 4,
           "ocupacion_predicha": 30,
           "ocupacion_predicha_pct": 50.0,
-          "ocupacion_real": 11,
-          "ocupacion_real_pct": 18.3,
-          "error_abs": 19
+          "ocupacion_real": 16,
+          "ocupacion_real_pct": 26.7,
+          "error_abs": 14
         },
         {
           "hora_salida": "21:15",
@@ -6743,9 +6743,9 @@
           "ocupacion_d3": 2,
           "ocupacion_predicha": 19,
           "ocupacion_predicha_pct": 43.2,
-          "ocupacion_real": 11,
-          "ocupacion_real_pct": 25.0,
-          "error_abs": 8
+          "ocupacion_real": 14,
+          "ocupacion_real_pct": 31.8,
+          "error_abs": 5
         },
         {
           "hora_salida": "21:50",
@@ -6814,10 +6814,10 @@
       "n_servicios": 70,
       "asientos_totales": 3860,
       "pasajeros_previstos": 2214,
-      "pasajeros_reales": 734,
+      "pasajeros_reales": 727,
       "ocupacion_predicha_pct": 57.4,
-      "ocupacion_real_pct": 19.0,
-      "mae_dia": 21.29,
+      "ocupacion_real_pct": 18.8,
+      "mae_dia": 21.39,
       "grupos_decisorios": 7,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -6830,9 +6830,9 @@
           "n_servicios": 25,
           "asientos_totales": 1452,
           "pasajeros_previstos": 946,
-          "pasajeros_reales": 219,
+          "pasajeros_reales": 212,
           "ocupacion_predicha_pct": 65.2,
-          "ocupacion_real_pct": 15.1,
+          "ocupacion_real_pct": 14.6,
           "delta_buses": 0,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -7698,9 +7698,9 @@
           "ocupacion_d3": 0,
           "ocupacion_predicha": 39,
           "ocupacion_predicha_pct": 65.0,
-          "ocupacion_real": 16,
-          "ocupacion_real_pct": 26.7,
-          "error_abs": 23
+          "ocupacion_real": 9,
+          "ocupacion_real_pct": 15.0,
+          "error_abs": 30
         },
         {
           "hora_salida": "19:30",
@@ -8009,10 +8009,10 @@
       "n_servicios": 71,
       "asientos_totales": 3905,
       "pasajeros_previstos": 2267,
-      "pasajeros_reales": 735,
+      "pasajeros_reales": 746,
       "ocupacion_predicha_pct": 58.1,
-      "ocupacion_real_pct": 18.8,
-      "mae_dia": 21.61,
+      "ocupacion_real_pct": 19.1,
+      "mae_dia": 21.45,
       "grupos_decisorios": 6,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -8025,9 +8025,9 @@
           "n_servicios": 28,
           "asientos_totales": 1648,
           "pasajeros_previstos": 1050,
-          "pasajeros_reales": 294,
+          "pasajeros_reales": 304,
           "ocupacion_predicha_pct": 63.7,
-          "ocupacion_real_pct": 17.8,
+          "ocupacion_real_pct": 18.4,
           "delta_buses": 0,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -8041,9 +8041,9 @@
           "n_servicios": 7,
           "asientos_totales": 420,
           "pasajeros_previstos": 190,
-          "pasajeros_reales": 14,
+          "pasajeros_reales": 15,
           "ocupacion_predicha_pct": 45.2,
-          "ocupacion_real_pct": 3.3,
+          "ocupacion_real_pct": 3.6,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -8689,9 +8689,9 @@
           "ocupacion_d3": 0,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
-          "ocupacion_real": 3,
-          "ocupacion_real_pct": 5.0,
-          "error_abs": 23
+          "ocupacion_real": 4,
+          "ocupacion_real_pct": 6.7,
+          "error_abs": 22
         },
         {
           "hora_salida": "18:00",
@@ -8905,9 +8905,9 @@
           "ocupacion_d3": 3,
           "ocupacion_predicha": 36,
           "ocupacion_predicha_pct": 60.0,
-          "ocupacion_real": 4,
-          "ocupacion_real_pct": 6.7,
-          "error_abs": 32
+          "ocupacion_real": 14,
+          "ocupacion_real_pct": 23.3,
+          "error_abs": 22
         },
         {
           "hora_salida": "19:30",
@@ -9983,10 +9983,10 @@
       "n_servicios": 39,
       "asientos_totales": 2144,
       "pasajeros_previstos": 974,
-      "pasajeros_reales": 936,
+      "pasajeros_reales": 917,
       "ocupacion_predicha_pct": 45.4,
-      "ocupacion_real_pct": 43.7,
-      "mae_dia": 7.85,
+      "ocupacion_real_pct": 42.8,
+      "mae_dia": 8.33,
       "grupos_decisorios": 3,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -9999,9 +9999,9 @@
           "n_servicios": 14,
           "asientos_totales": 808,
           "pasajeros_previstos": 402,
-          "pasajeros_reales": 411,
+          "pasajeros_reales": 392,
           "ocupacion_predicha_pct": 49.8,
-          "ocupacion_real_pct": 50.9,
+          "ocupacion_real_pct": 48.5,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -10683,9 +10683,9 @@
           "ocupacion_d3": 8,
           "ocupacion_predicha": 34,
           "ocupacion_predicha_pct": 56.7,
-          "ocupacion_real": 24,
-          "ocupacion_real_pct": 40.0,
-          "error_abs": 10
+          "ocupacion_real": 5,
+          "ocupacion_real_pct": 8.3,
+          "error_abs": 29
         },
         {
           "hora_salida": "21:15",
@@ -10742,10 +10742,10 @@
       "n_servicios": 25,
       "asientos_totales": 1316,
       "pasajeros_previstos": 719,
-      "pasajeros_reales": 721,
+      "pasajeros_reales": 703,
       "ocupacion_predicha_pct": 54.6,
-      "ocupacion_real_pct": 54.8,
-      "mae_dia": 5.84,
+      "ocupacion_real_pct": 53.4,
+      "mae_dia": 6.56,
       "grupos_decisorios": 1,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -10758,9 +10758,9 @@
           "n_servicios": 9,
           "asientos_totales": 508,
           "pasajeros_previstos": 309,
-          "pasajeros_reales": 281,
+          "pasajeros_reales": 263,
           "ocupacion_predicha_pct": 60.8,
-          "ocupacion_real_pct": 55.3,
+          "ocupacion_real_pct": 51.8,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -11034,9 +11034,9 @@
           "ocupacion_d3": 3,
           "ocupacion_predicha": 32,
           "ocupacion_predicha_pct": 53.3,
-          "ocupacion_real": 22,
-          "ocupacion_real_pct": 36.7,
-          "error_abs": 10
+          "ocupacion_real": 17,
+          "ocupacion_real_pct": 28.3,
+          "error_abs": 15
         },
         {
           "hora_salida": "19:30",
@@ -11238,9 +11238,9 @@
           "ocupacion_d3": 7,
           "ocupacion_predicha": 35,
           "ocupacion_predicha_pct": 58.3,
-          "ocupacion_real": 35,
-          "ocupacion_real_pct": 58.3,
-          "error_abs": 0
+          "ocupacion_real": 22,
+          "ocupacion_real_pct": 36.7,
+          "error_abs": 13
         },
         {
           "hora_salida": "21:15",
@@ -12144,10 +12144,10 @@
       "n_servicios": 32,
       "asientos_totales": 1701,
       "pasajeros_previstos": 847,
-      "pasajeros_reales": 925,
+      "pasajeros_reales": 922,
       "ocupacion_predicha_pct": 49.8,
-      "ocupacion_real_pct": 54.4,
-      "mae_dia": 6.12,
+      "ocupacion_real_pct": 54.2,
+      "mae_dia": 6.03,
       "grupos_decisorios": 3,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -12208,9 +12208,9 @@
           "n_servicios": 2,
           "asientos_totales": 120,
           "pasajeros_previstos": 34,
-          "pasajeros_reales": 63,
+          "pasajeros_reales": 60,
           "ocupacion_predicha_pct": 28.3,
-          "ocupacion_real_pct": 52.5,
+          "ocupacion_real_pct": 50.0,
           "delta_buses": -1,
           "delta_regla": -1,
           "delta_correcto": 0,
@@ -12368,9 +12368,9 @@
           "ocupacion_d3": 6,
           "ocupacion_predicha": 16,
           "ocupacion_predicha_pct": 26.7,
-          "ocupacion_real": 33,
-          "ocupacion_real_pct": 55.0,
-          "error_abs": 17
+          "ocupacion_real": 30,
+          "ocupacion_real_pct": 50.0,
+          "error_abs": 14
         },
         {
           "hora_salida": "18:00",
@@ -13414,10 +13414,10 @@
       "n_servicios": 30,
       "asientos_totales": 1565,
       "pasajeros_previstos": 1044,
-      "pasajeros_reales": 1007,
+      "pasajeros_reales": 993,
       "ocupacion_predicha_pct": 66.7,
-      "ocupacion_real_pct": 64.3,
-      "mae_dia": 6.3,
+      "ocupacion_real_pct": 63.5,
+      "mae_dia": 6.57,
       "grupos_decisorios": 2,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -13430,9 +13430,9 @@
           "n_servicios": 11,
           "asientos_totales": 628,
           "pasajeros_previstos": 450,
-          "pasajeros_reales": 382,
+          "pasajeros_reales": 362,
           "ocupacion_predicha_pct": 71.7,
-          "ocupacion_real_pct": 60.8,
+          "ocupacion_real_pct": 57.6,
           "delta_buses": 0,
           "delta_regla": -1,
           "delta_correcto": -2,
@@ -13590,9 +13590,9 @@
           "n_servicios": 1,
           "asientos_totales": 60,
           "pasajeros_previstos": 54,
-          "pasajeros_reales": 40,
+          "pasajeros_reales": 46,
           "ocupacion_predicha_pct": 90.0,
-          "ocupacion_real_pct": 66.7,
+          "ocupacion_real_pct": 76.7,
           "delta_buses": 1,
           "delta_regla": 1,
           "delta_correcto": 0,
@@ -13798,9 +13798,9 @@
           "ocupacion_d3": 12,
           "ocupacion_predicha": 54,
           "ocupacion_predicha_pct": 90.0,
-          "ocupacion_real": 40,
-          "ocupacion_real_pct": 66.7,
-          "error_abs": 14
+          "ocupacion_real": 46,
+          "ocupacion_real_pct": 76.7,
+          "error_abs": 8
         },
         {
           "hora_salida": "19:30",
@@ -13810,9 +13810,9 @@
           "ocupacion_d3": 4,
           "ocupacion_predicha": 39,
           "ocupacion_predicha_pct": 65.0,
-          "ocupacion_real": 42,
-          "ocupacion_real_pct": 70.0,
-          "error_abs": 3
+          "ocupacion_real": 31,
+          "ocupacion_real_pct": 51.7,
+          "error_abs": 8
         },
         {
           "hora_salida": "19:30",
@@ -13990,9 +13990,9 @@
           "ocupacion_d3": 4,
           "ocupacion_predicha": 44,
           "ocupacion_predicha_pct": 73.3,
-          "ocupacion_real": 37,
-          "ocupacion_real_pct": 61.7,
-          "error_abs": 7
+          "ocupacion_real": 28,
+          "ocupacion_real_pct": 46.7,
+          "error_abs": 16
         },
         {
           "hora_salida": "21:15",
@@ -14049,10 +14049,10 @@
       "n_servicios": 19,
       "asientos_totales": 1026,
       "pasajeros_previstos": 553,
-      "pasajeros_reales": 574,
+      "pasajeros_reales": 541,
       "ocupacion_predicha_pct": 53.9,
-      "ocupacion_real_pct": 55.9,
-      "mae_dia": 7.21,
+      "ocupacion_real_pct": 52.7,
+      "mae_dia": 6.42,
       "grupos_decisorios": 1,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -14065,9 +14065,9 @@
           "n_servicios": 9,
           "asientos_totales": 508,
           "pasajeros_previstos": 283,
-          "pasajeros_reales": 279,
+          "pasajeros_reales": 246,
           "ocupacion_predicha_pct": 55.7,
-          "ocupacion_real_pct": 54.9,
+          "ocupacion_real_pct": 48.4,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -14273,9 +14273,9 @@
           "ocupacion_d3": 5,
           "ocupacion_predicha": 34,
           "ocupacion_predicha_pct": 56.7,
-          "ocupacion_real": 58,
-          "ocupacion_real_pct": 96.7,
-          "error_abs": 24
+          "ocupacion_real": 31,
+          "ocupacion_real_pct": 51.7,
+          "error_abs": 3
         },
         {
           "hora_salida": "19:30",
@@ -14393,9 +14393,9 @@
           "ocupacion_d3": 4,
           "ocupacion_predicha": 33,
           "ocupacion_predicha_pct": 55.0,
-          "ocupacion_real": 28,
-          "ocupacion_real_pct": 46.7,
-          "error_abs": 5
+          "ocupacion_real": 22,
+          "ocupacion_real_pct": 36.7,
+          "error_abs": 11
         },
         {
           "hora_salida": "21:15",
@@ -15374,10 +15374,10 @@
       "n_servicios": 45,
       "asientos_totales": 2496,
       "pasajeros_previstos": 1199,
-      "pasajeros_reales": 990,
+      "pasajeros_reales": 995,
       "ocupacion_predicha_pct": 48.0,
-      "ocupacion_real_pct": 39.7,
-      "mae_dia": 6.47,
+      "ocupacion_real_pct": 39.9,
+      "mae_dia": 6.4,
       "grupos_decisorios": 4,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -15390,9 +15390,9 @@
           "n_servicios": 18,
           "asientos_totales": 1048,
           "pasajeros_previstos": 592,
-          "pasajeros_reales": 493,
+          "pasajeros_reales": 498,
           "ocupacion_predicha_pct": 56.5,
-          "ocupacion_real_pct": 47.0,
+          "ocupacion_real_pct": 47.5,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -15986,9 +15986,9 @@
           "ocupacion_d3": 2,
           "ocupacion_predicha": 28,
           "ocupacion_predicha_pct": 46.7,
-          "ocupacion_real": 28,
-          "ocupacion_real_pct": 46.7,
-          "error_abs": 0
+          "ocupacion_real": 9,
+          "ocupacion_real_pct": 15.0,
+          "error_abs": 19
         },
         {
           "hora_salida": "19:45",
@@ -16118,9 +16118,9 @@
           "ocupacion_d3": 2,
           "ocupacion_predicha": 31,
           "ocupacion_predicha_pct": 51.7,
-          "ocupacion_real": 8,
-          "ocupacion_real_pct": 13.3,
-          "error_abs": 23
+          "ocupacion_real": 32,
+          "ocupacion_real_pct": 53.3,
+          "error_abs": 1
         },
         {
           "hora_salida": "21:15",
@@ -16189,10 +16189,10 @@
       "n_servicios": 27,
       "asientos_totales": 1461,
       "pasajeros_previstos": 663,
-      "pasajeros_reales": 688,
+      "pasajeros_reales": 711,
       "ocupacion_predicha_pct": 45.4,
-      "ocupacion_real_pct": 47.1,
-      "mae_dia": 7.52,
+      "ocupacion_real_pct": 48.7,
+      "mae_dia": 7.7,
       "grupos_decisorios": 2,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -16205,9 +16205,9 @@
           "n_servicios": 9,
           "asientos_totales": 508,
           "pasajeros_previstos": 253,
-          "pasajeros_reales": 232,
+          "pasajeros_reales": 255,
           "ocupacion_predicha_pct": 49.8,
-          "ocupacion_real_pct": 45.7,
+          "ocupacion_real_pct": 50.2,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -16681,9 +16681,9 @@
           "ocupacion_d3": 5,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
-          "ocupacion_real": 17,
-          "ocupacion_real_pct": 28.3,
-          "error_abs": 9
+          "ocupacion_real": 40,
+          "ocupacion_real_pct": 66.7,
+          "error_abs": 14
         },
         {
           "hora_salida": "21:45",
@@ -16740,10 +16740,10 @@
       "n_servicios": 34,
       "asientos_totales": 1832,
       "pasajeros_previstos": 1183,
-      "pasajeros_reales": 852,
+      "pasajeros_reales": 853,
       "ocupacion_predicha_pct": 64.6,
-      "ocupacion_real_pct": 46.5,
-      "mae_dia": 10.32,
+      "ocupacion_real_pct": 46.6,
+      "mae_dia": 10.29,
       "grupos_decisorios": 3,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -16756,9 +16756,9 @@
           "n_servicios": 11,
           "asientos_totales": 628,
           "pasajeros_previstos": 418,
-          "pasajeros_reales": 293,
+          "pasajeros_reales": 306,
           "ocupacion_predicha_pct": 66.6,
-          "ocupacion_real_pct": 46.7,
+          "ocupacion_real_pct": 48.7,
           "delta_buses": 0,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -16804,9 +16804,9 @@
           "n_servicios": 2,
           "asientos_totales": 120,
           "pasajeros_previstos": 66,
-          "pasajeros_reales": 68,
+          "pasajeros_reales": 56,
           "ocupacion_predicha_pct": 55.0,
-          "ocupacion_real_pct": 56.7,
+          "ocupacion_real_pct": 46.7,
           "delta_buses": -1,
           "delta_regla": 0,
           "delta_correcto": 0,
@@ -17036,9 +17036,9 @@
           "ocupacion_d3": 2,
           "ocupacion_predicha": 35,
           "ocupacion_predicha_pct": 58.3,
-          "ocupacion_real": 34,
-          "ocupacion_real_pct": 56.7,
-          "error_abs": 1
+          "ocupacion_real": 22,
+          "ocupacion_real_pct": 36.7,
+          "error_abs": 13
         },
         {
           "hora_salida": "18:00",
@@ -17180,9 +17180,9 @@
           "ocupacion_d3": 1,
           "ocupacion_predicha": 42,
           "ocupacion_predicha_pct": 70.0,
-          "ocupacion_real": 21,
-          "ocupacion_real_pct": 35.0,
-          "error_abs": 21
+          "ocupacion_real": 34,
+          "ocupacion_real_pct": 56.7,
+          "error_abs": 8
         },
         {
           "hora_salida": "19:30",
@@ -17407,10 +17407,10 @@
       "n_servicios": 38,
       "asientos_totales": 2126,
       "pasajeros_previstos": 1347,
-      "pasajeros_reales": 1157,
+      "pasajeros_reales": 1216,
       "ocupacion_predicha_pct": 63.4,
-      "ocupacion_real_pct": 54.4,
-      "mae_dia": 10.37,
+      "ocupacion_real_pct": 57.2,
+      "mae_dia": 9.39,
       "grupos_decisorios": 3,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -17423,9 +17423,9 @@
           "n_servicios": 16,
           "asientos_totales": 928,
           "pasajeros_previstos": 657,
-          "pasajeros_reales": 529,
+          "pasajeros_reales": 588,
           "ocupacion_predicha_pct": 70.8,
-          "ocupacion_real_pct": 57.0,
+          "ocupacion_real_pct": 63.4,
           "delta_buses": 0,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -17927,9 +17927,9 @@
           "ocupacion_d3": 3,
           "ocupacion_predicha": 39,
           "ocupacion_predicha_pct": 65.0,
-          "ocupacion_real": 15,
-          "ocupacion_real_pct": 25.0,
-          "error_abs": 24
+          "ocupacion_real": 50,
+          "ocupacion_real_pct": 83.3,
+          "error_abs": 11
         },
         {
           "hora_salida": "19:30",
@@ -18059,9 +18059,9 @@
           "ocupacion_d3": 3,
           "ocupacion_predicha": 41,
           "ocupacion_predicha_pct": 68.3,
-          "ocupacion_real": 15,
-          "ocupacion_real_pct": 25.0,
-          "error_abs": 26
+          "ocupacion_real": 39,
+          "ocupacion_real_pct": 65.0,
+          "error_abs": 2
         },
         {
           "hora_salida": "21:45",
@@ -18921,10 +18921,10 @@
       "n_servicios": 36,
       "asientos_totales": 1981,
       "pasajeros_previstos": 982,
-      "pasajeros_reales": 1309,
+      "pasajeros_reales": 1330,
       "ocupacion_predicha_pct": 49.6,
-      "ocupacion_real_pct": 66.1,
-      "mae_dia": 16.14,
+      "ocupacion_real_pct": 67.1,
+      "mae_dia": 16.67,
       "grupos_decisorios": 3,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -18937,13 +18937,13 @@
           "n_servicios": 13,
           "asientos_totales": 748,
           "pasajeros_previstos": 343,
-          "pasajeros_reales": 621,
+          "pasajeros_reales": 642,
           "ocupacion_predicha_pct": 45.9,
-          "ocupacion_real_pct": 83.0,
+          "ocupacion_real_pct": 85.8,
           "delta_buses": -1,
           "delta_regla": -2,
-          "delta_correcto": 0,
-          "error_decision": -1,
+          "delta_correcto": 1,
+          "error_decision": -2,
           "etiqueta": "Reducir",
           "decide": true
         },
@@ -19425,9 +19425,9 @@
           "ocupacion_d3": 9,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
-          "ocupacion_real": 51,
-          "ocupacion_real_pct": 85.0,
-          "error_abs": 25
+          "ocupacion_real": 58,
+          "ocupacion_real_pct": 96.7,
+          "error_abs": 32
         },
         {
           "hora_salida": "19:30",
@@ -19569,9 +19569,9 @@
           "ocupacion_d3": 5,
           "ocupacion_predicha": 46,
           "ocupacion_predicha_pct": 76.7,
-          "ocupacion_real": 45,
-          "ocupacion_real_pct": 75.0,
-          "error_abs": 1
+          "ocupacion_real": 59,
+          "ocupacion_real_pct": 98.3,
+          "error_abs": 13
         },
         {
           "hora_salida": "21:45",
@@ -19628,10 +19628,10 @@
       "n_servicios": 36,
       "asientos_totales": 1881,
       "pasajeros_previstos": 878,
-      "pasajeros_reales": 1035,
+      "pasajeros_reales": 1036,
       "ocupacion_predicha_pct": 46.7,
-      "ocupacion_real_pct": 55.0,
-      "mae_dia": 10.08,
+      "ocupacion_real_pct": 55.1,
+      "mae_dia": 10.06,
       "grupos_decisorios": 2,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -19644,9 +19644,9 @@
           "n_servicios": 11,
           "asientos_totales": 628,
           "pasajeros_previstos": 283,
-          "pasajeros_reales": 359,
+          "pasajeros_reales": 360,
           "ocupacion_predicha_pct": 45.1,
-          "ocupacion_real_pct": 57.2,
+          "ocupacion_real_pct": 57.3,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -20100,9 +20100,9 @@
           "ocupacion_d3": 2,
           "ocupacion_predicha": 38,
           "ocupacion_predicha_pct": 63.3,
-          "ocupacion_real": 34,
-          "ocupacion_real_pct": 56.7,
-          "error_abs": 4
+          "ocupacion_real": 35,
+          "ocupacion_real_pct": 58.3,
+          "error_abs": 3
         },
         {
           "hora_salida": "19:30",
@@ -20351,10 +20351,10 @@
       "n_servicios": 32,
       "asientos_totales": 1697,
       "pasajeros_previstos": 956,
-      "pasajeros_reales": 689,
+      "pasajeros_reales": 680,
       "ocupacion_predicha_pct": 56.3,
-      "ocupacion_real_pct": 40.6,
-      "mae_dia": 13.09,
+      "ocupacion_real_pct": 40.1,
+      "mae_dia": 13.38,
       "grupos_decisorios": 2,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -20367,9 +20367,9 @@
           "n_servicios": 11,
           "asientos_totales": 628,
           "pasajeros_previstos": 347,
-          "pasajeros_reales": 230,
+          "pasajeros_reales": 221,
           "ocupacion_predicha_pct": 55.3,
-          "ocupacion_real_pct": 36.6,
+          "ocupacion_real_pct": 35.2,
           "delta_buses": 0,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -20831,9 +20831,9 @@
           "ocupacion_d3": 2,
           "ocupacion_predicha": 44,
           "ocupacion_predicha_pct": 73.3,
-          "ocupacion_real": 26,
-          "ocupacion_real_pct": 43.3,
-          "error_abs": 18
+          "ocupacion_real": 17,
+          "ocupacion_real_pct": 28.3,
+          "error_abs": 27
         },
         {
           "hora_salida": "19:30",
@@ -21010,10 +21010,10 @@
       "n_servicios": 36,
       "asientos_totales": 1881,
       "pasajeros_previstos": 898,
-      "pasajeros_reales": 750,
+      "pasajeros_reales": 757,
       "ocupacion_predicha_pct": 47.7,
-      "ocupacion_real_pct": 39.9,
-      "mae_dia": 10.0,
+      "ocupacion_real_pct": 40.2,
+      "mae_dia": 10.19,
       "grupos_decisorios": 2,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -21026,9 +21026,9 @@
           "n_servicios": 12,
           "asientos_totales": 688,
           "pasajeros_previstos": 299,
-          "pasajeros_reales": 286,
+          "pasajeros_reales": 293,
           "ocupacion_predicha_pct": 43.5,
-          "ocupacion_real_pct": 41.6,
+          "ocupacion_real_pct": 42.6,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -21674,9 +21674,9 @@
           "ocupacion_d3": 0,
           "ocupacion_predicha": 17,
           "ocupacion_predicha_pct": 28.3,
-          "ocupacion_real": 23,
-          "ocupacion_real_pct": 38.3,
-          "error_abs": 6
+          "ocupacion_real": 30,
+          "ocupacion_real_pct": 50.0,
+          "error_abs": 13
         },
         {
           "hora_salida": "21:45",
@@ -22088,10 +22088,10 @@
       "n_servicios": 34,
       "asientos_totales": 1880,
       "pasajeros_previstos": 837,
-      "pasajeros_reales": 1276,
+      "pasajeros_reales": 1288,
       "ocupacion_predicha_pct": 44.5,
-      "ocupacion_real_pct": 67.9,
-      "mae_dia": 13.26,
+      "ocupacion_real_pct": 68.5,
+      "mae_dia": 13.62,
       "grupos_decisorios": 3,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -22104,9 +22104,9 @@
           "n_servicios": 14,
           "asientos_totales": 808,
           "pasajeros_previstos": 324,
-          "pasajeros_reales": 555,
+          "pasajeros_reales": 567,
           "ocupacion_predicha_pct": 40.1,
-          "ocupacion_real_pct": 68.7,
+          "ocupacion_real_pct": 70.2,
           "delta_buses": 0,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -22676,9 +22676,9 @@
           "ocupacion_d3": 4,
           "ocupacion_predicha": 20,
           "ocupacion_predicha_pct": 33.3,
-          "ocupacion_real": 34,
-          "ocupacion_real_pct": 56.7,
-          "error_abs": 14
+          "ocupacion_real": 46,
+          "ocupacion_real_pct": 76.7,
+          "error_abs": 26
         },
         {
           "hora_salida": "21:45",
@@ -22723,10 +22723,10 @@
       "n_servicios": 47,
       "asientos_totales": 2615,
       "pasajeros_previstos": 1307,
-      "pasajeros_reales": 1427,
+      "pasajeros_reales": 1435,
       "ocupacion_predicha_pct": 50.0,
-      "ocupacion_real_pct": 54.6,
-      "mae_dia": 13.87,
+      "ocupacion_real_pct": 54.9,
+      "mae_dia": 14.04,
       "grupos_decisorios": 4,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -22739,9 +22739,9 @@
           "n_servicios": 16,
           "asientos_totales": 928,
           "pasajeros_previstos": 437,
-          "pasajeros_reales": 586,
+          "pasajeros_reales": 594,
           "ocupacion_predicha_pct": 47.1,
-          "ocupacion_real_pct": 63.1,
+          "ocupacion_real_pct": 64.0,
           "delta_buses": 0,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -23535,9 +23535,9 @@
           "ocupacion_d3": 6,
           "ocupacion_predicha": 19,
           "ocupacion_predicha_pct": 31.7,
-          "ocupacion_real": 36,
-          "ocupacion_real_pct": 60.0,
-          "error_abs": 17
+          "ocupacion_real": 44,
+          "ocupacion_real_pct": 73.3,
+          "error_abs": 25
         },
         {
           "hora_salida": "21:45",
@@ -23594,10 +23594,10 @@
       "n_servicios": 31,
       "asientos_totales": 1714,
       "pasajeros_previstos": 1055,
-      "pasajeros_reales": 1221,
+      "pasajeros_reales": 1214,
       "ocupacion_predicha_pct": 61.6,
-      "ocupacion_real_pct": 71.2,
-      "mae_dia": 13.68,
+      "ocupacion_real_pct": 70.8,
+      "mae_dia": 13.65,
       "grupos_decisorios": 1,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -23610,9 +23610,9 @@
           "n_servicios": 12,
           "asientos_totales": 688,
           "pasajeros_previstos": 392,
-          "pasajeros_reales": 513,
+          "pasajeros_reales": 509,
           "ocupacion_predicha_pct": 57.0,
-          "ocupacion_real_pct": 74.6,
+          "ocupacion_real_pct": 74.0,
           "delta_buses": 0,
           "delta_regla": -2,
           "delta_correcto": -1,
@@ -23674,9 +23674,9 @@
           "n_servicios": 2,
           "asientos_totales": 120,
           "pasajeros_previstos": 83,
-          "pasajeros_reales": 47,
+          "pasajeros_reales": 44,
           "ocupacion_predicha_pct": 69.2,
-          "ocupacion_real_pct": 39.2,
+          "ocupacion_real_pct": 36.7,
           "delta_buses": 0,
           "delta_regla": 0,
           "delta_correcto": -1,
@@ -23910,9 +23910,9 @@
           "ocupacion_d3": 3,
           "ocupacion_predicha": 40,
           "ocupacion_predicha_pct": 66.7,
-          "ocupacion_real": 20,
-          "ocupacion_real_pct": 33.3,
-          "error_abs": 20
+          "ocupacion_real": 17,
+          "ocupacion_real_pct": 28.3,
+          "error_abs": 23
         },
         {
           "hora_salida": "18:00",
@@ -24162,9 +24162,9 @@
           "ocupacion_d3": 7,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
-          "ocupacion_real": 40,
-          "ocupacion_real_pct": 66.7,
-          "error_abs": 14
+          "ocupacion_real": 36,
+          "ocupacion_real_pct": 60.0,
+          "error_abs": 10
         },
         {
           "hora_salida": "21:45",
@@ -24209,10 +24209,10 @@
       "n_servicios": 40,
       "asientos_totales": 2128,
       "pasajeros_previstos": 1186,
-      "pasajeros_reales": 1295,
+      "pasajeros_reales": 1310,
       "ocupacion_predicha_pct": 55.7,
-      "ocupacion_real_pct": 60.9,
-      "mae_dia": 9.78,
+      "ocupacion_real_pct": 61.6,
+      "mae_dia": 9.65,
       "grupos_decisorios": 3,
       "aciertos_decisorios": 2,
       "origen_pred": {
@@ -24225,9 +24225,9 @@
           "n_servicios": 14,
           "asientos_totales": 808,
           "pasajeros_previstos": 426,
-          "pasajeros_reales": 494,
+          "pasajeros_reales": 509,
           "ocupacion_predicha_pct": 52.7,
-          "ocupacion_real_pct": 61.1,
+          "ocupacion_real_pct": 63.0,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -24949,9 +24949,9 @@
           "ocupacion_d3": 1,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
-          "ocupacion_real": 16,
-          "ocupacion_real_pct": 26.7,
-          "error_abs": 10
+          "ocupacion_real": 31,
+          "ocupacion_real_pct": 51.7,
+          "error_abs": 5
         },
         {
           "hora_salida": "21:45",
@@ -24996,10 +24996,10 @@
       "n_servicios": 38,
       "asientos_totales": 2043,
       "pasajeros_previstos": 1227,
-      "pasajeros_reales": 819,
+      "pasajeros_reales": 833,
       "ocupacion_predicha_pct": 60.1,
-      "ocupacion_real_pct": 40.1,
-      "mae_dia": 13.47,
+      "ocupacion_real_pct": 40.8,
+      "mae_dia": 13.58,
       "grupos_decisorios": 2,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -25012,9 +25012,9 @@
           "n_servicios": 14,
           "asientos_totales": 808,
           "pasajeros_previstos": 440,
-          "pasajeros_reales": 286,
+          "pasajeros_reales": 300,
           "ocupacion_predicha_pct": 54.5,
-          "ocupacion_real_pct": 35.4,
+          "ocupacion_real_pct": 37.1,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -25588,9 +25588,9 @@
           "ocupacion_d3": 0,
           "ocupacion_predicha": 29,
           "ocupacion_predicha_pct": 48.3,
-          "ocupacion_real": 24,
-          "ocupacion_real_pct": 40.0,
-          "error_abs": 5
+          "ocupacion_real": 38,
+          "ocupacion_real_pct": 63.3,
+          "error_abs": 9
         },
         {
           "hora_salida": "19:45",
@@ -25743,10 +25743,10 @@
       "n_servicios": 37,
       "asientos_totales": 1975,
       "pasajeros_previstos": 1151,
-      "pasajeros_reales": 836,
+      "pasajeros_reales": 842,
       "ocupacion_predicha_pct": 58.3,
-      "ocupacion_real_pct": 42.3,
-      "mae_dia": 11.7,
+      "ocupacion_real_pct": 42.6,
+      "mae_dia": 11.54,
       "grupos_decisorios": 3,
       "aciertos_decisorios": 1,
       "origen_pred": {
@@ -25759,9 +25759,9 @@
           "n_servicios": 13,
           "asientos_totales": 748,
           "pasajeros_previstos": 413,
-          "pasajeros_reales": 330,
+          "pasajeros_reales": 333,
           "ocupacion_predicha_pct": 55.2,
-          "ocupacion_real_pct": 44.1,
+          "ocupacion_real_pct": 44.5,
           "delta_buses": -1,
           "delta_regla": -2,
           "delta_correcto": -2,
@@ -25855,9 +25855,9 @@
           "n_servicios": 2,
           "asientos_totales": 120,
           "pasajeros_previstos": 56,
-          "pasajeros_reales": 10,
+          "pasajeros_reales": 13,
           "ocupacion_predicha_pct": 46.7,
-          "ocupacion_real_pct": 8.3,
+          "ocupacion_real_pct": 10.8,
           "delta_buses": -1,
           "delta_regla": 0,
           "delta_correcto": -1,
@@ -26103,9 +26103,9 @@
           "ocupacion_d3": 0,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
-          "ocupacion_real": 6,
-          "ocupacion_real_pct": 10.0,
-          "error_abs": 20
+          "ocupacion_real": 9,
+          "ocupacion_real_pct": 15.0,
+          "error_abs": 17
         },
         {
           "hora_salida": "18:00",
@@ -26427,9 +26427,9 @@
           "ocupacion_d3": 3,
           "ocupacion_predicha": 41,
           "ocupacion_predicha_pct": 68.3,
-          "ocupacion_real": 21,
-          "ocupacion_real_pct": 35.0,
-          "error_abs": 20
+          "ocupacion_real": 24,
+          "ocupacion_real_pct": 40.0,
+          "error_abs": 17
         },
         {
           "hora_salida": "21:45",
@@ -27492,10 +27492,10 @@
       "n_servicios": 10,
       "asientos_totales": 513,
       "pasajeros_previstos": 269,
-      "pasajeros_reales": 378,
+      "pasajeros_reales": 372,
       "ocupacion_predicha_pct": 52.4,
-      "ocupacion_real_pct": 73.7,
-      "mae_dia": 13.7,
+      "ocupacion_real_pct": 72.5,
+      "mae_dia": 13.1,
       "grupos_decisorios": 1,
       "aciertos_decisorios": 0,
       "origen_pred": {
@@ -27572,9 +27572,9 @@
           "n_servicios": 1,
           "asientos_totales": 60,
           "pasajeros_previstos": 26,
-          "pasajeros_reales": 51,
+          "pasajeros_reales": 45,
           "ocupacion_predicha_pct": 43.3,
-          "ocupacion_real_pct": 85.0,
+          "ocupacion_real_pct": 75.0,
           "delta_buses": -1,
           "delta_regla": 0,
           "delta_correcto": 0,
@@ -27676,9 +27676,9 @@
           "ocupacion_d3": 15,
           "ocupacion_predicha": 26,
           "ocupacion_predicha_pct": 43.3,
-          "ocupacion_real": 51,
-          "ocupacion_real_pct": 85.0,
-          "error_abs": 25
+          "ocupacion_real": 45,
+          "ocupacion_real_pct": 75.0,
+          "error_abs": 19
         },
         {
           "hora_salida": "19:45",
