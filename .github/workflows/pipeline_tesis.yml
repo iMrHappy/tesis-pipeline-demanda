@@ -2,14 +2,12 @@ name: Pipeline Diario Lima-Chiclayo
 
 on:
   schedule:
-    # Varios intentos repartidos (GitHub puede retrasar o descartar runs programados).
-    # La guardia evita duplicar trabajo: si ya esta completo, el run termina rapido.
-    - cron: '17 14 * * *'   # 09:17 Lima (principal)
-    - cron: '47 15 * * *'   # 10:47 Lima
+    # Franja valida para D+3: desde las 11:30 Lima. GitHub los retrasa, por eso hay varios.
     - cron: '17 17 * * *'   # 12:17 Lima
     - cron: '47 18 * * *'   # 13:47 Lima
     - cron: '17 20 * * *'   # 15:17 Lima
-    - cron: '47 21 * * *'   # 16:47 Lima (ultimo respaldo)
+    - cron: '47 21 * * *'   # 16:47 Lima
+    - cron: '17 23 * * *'   # 18:17 Lima
 
   workflow_dispatch:
     inputs:
@@ -18,7 +16,7 @@ on:
         type: boolean
         default: false
       offsets:
-        description: "Dias a capturar separados por coma (vacio = 0,3). Ej: 2"
+        description: "Dias a capturar separados por coma (vacio = los que indique la guardia). Ej: 2"
         type: string
         default: ""
 
@@ -75,18 +73,15 @@ jobs:
         run: |
           python -c "import sys; print('Python paths:', sys.path); from legacy.membership import trimf; print('Importacion correcta:', trimf)"
 
-      - name: Guardia - ya se capturo redBus hoy?
+      - name: Guardia - que fechas toca capturar hoy?
         id: guardia
         run: python src/guardia_diaria.py
 
-      # DATO PRINCIPAL: ingesta redBus con reintentos.
-      # El script sale con 1 solo ante fallos reales (no por fechas omitidas por desfase UTC),
-      # por eso aqui los reintentos si tienen sentido.
       - name: Ingesta redBus (con reintentos)
         if: steps.guardia.outputs.ya_corrio != 'true' || github.event.inputs.forzar_captura == 'true'
         timeout-minutes: 20
         env:
-          OFFSETS: ${{ github.event.inputs.offsets }}
+          OFFSETS: ${{ github.event.inputs.offsets || steps.guardia.outputs.offsets }}
         run: |
           for intento in 1 2 3; do
             if python src/test_apify.py; then
@@ -99,21 +94,18 @@ jobs:
 
           exit 1
 
-      # CLIMA: fuente secundaria. Si se cuelga, se corta a los 3 minutos y el flujo sigue.
       - name: Ingesta clima (secundaria)
         if: steps.guardia.outputs.ya_corrio != 'true' || github.event.inputs.forzar_captura == 'true'
         timeout-minutes: 3
         continue-on-error: true
         run: python src/ingest_weather.py
 
-      # TRANSFORMACIONES
       - name: Transformaciones
         if: ${{ !cancelled() }}
         run: |
           python src/transform_weather.py
           python src/transform_staging.py
 
-      # FEATURES DE CALENDARIO
       - name: Actualizar features de calendario
         if: ${{ !cancelled() }}
         run: python src/feature_calendar.py
