@@ -1,0 +1,302 @@
+{
+  "fecha_viaje": "2026-12-24",
+  "servicios": [
+    {
+      "hora_salida": "09:00",
+      "operador": "Turismo Cautivo",
+      "tipo_bus": "MASTER",
+      "asientos_totales": 60,
+      "ocupacion_d3": 54,
+      "ocupacion_predicha": 54.0,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "10:00",
+      "operador": "Transportes Chiclayo",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 52,
+      "ocupacion_d3": 13,
+      "ocupacion_predicha": 40.8,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "10:00",
+      "operador": "Allinbus",
+      "tipo_bus": "GOLD",
+      "asientos_totales": 43,
+      "ocupacion_d3": 10,
+      "ocupacion_predicha": 33.7,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "11:00",
+      "operador": "Allinbus",
+      "tipo_bus": "GOLD",
+      "asientos_totales": 43,
+      "ocupacion_d3": 10,
+      "ocupacion_predicha": 33.7,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "11:15",
+      "operador": "Allinbus",
+      "tipo_bus": "GOLD",
+      "asientos_totales": 43,
+      "ocupacion_d3": 10,
+      "ocupacion_predicha": 33.7,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "11:30",
+      "operador": "Allinbus",
+      "tipo_bus": "GOLD",
+      "asientos_totales": 43,
+      "ocupacion_d3": 10,
+      "ocupacion_predicha": 33.7,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "14:00",
+      "operador": "Terramovil",
+      "tipo_bus": "TERRA PRIME",
+      "asientos_totales": 62,
+      "ocupacion_d3": 18,
+      "ocupacion_predicha": 39.6,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "15:00",
+      "operador": "Terramovil",
+      "tipo_bus": "TERRA PLUS",
+      "asientos_totales": 40,
+      "ocupacion_d3": 9,
+      "ocupacion_predicha": 29.4,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "15:00",
+      "operador": "Allinbus",
+      "tipo_bus": "GOLD",
+      "asientos_totales": 43,
+      "ocupacion_d3": 15,
+      "ocupacion_predicha": 38.3,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:00",
+      "operador": "Allinbus",
+      "tipo_bus": "GOLD",
+      "asientos_totales": 43,
+      "ocupacion_d3": 17,
+      "ocupacion_predicha": 39.2,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:00",
+      "operador": "Transportes Sullana Express",
+      "tipo_bus": "ECONOMICO",
+      "asientos_totales": 60,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 35.6,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:00",
+      "operador": "Terramovil",
+      "tipo_bus": "TERRA PLUS",
+      "asientos_totales": 39,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 27.8,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:15",
+      "operador": "Allinbus",
+      "tipo_bus": "GOLD",
+      "asientos_totales": 43,
+      "ocupacion_d3": 17,
+      "ocupacion_predicha": 39.2,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:25",
+      "operador": "Tours Rodriguez",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 63,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 43.6,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:30",
+      "operador": "Ronco Perú",
+      "tipo_bus": "COMERCIAL",
+      "asientos_totales": 60,
+      "ocupacion_d3": 4,
+      "ocupacion_predicha": 29.1,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "16:30",
+      "operador": "Allinbus",
+      "tipo_bus": "GOLD",
+      "asientos_totales": 43,
+      "ocupacion_d3": 17,
+      "ocupacion_predicha": 39.2,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:05",
+      "operador": "Tours Rodriguez",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 63,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 40.2,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:30",
+      "operador": "Transportes Sullana Express",
+      "tipo_bus": "ECONOMICO",
+      "asientos_totales": 60,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 32.2,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:30",
+      "operador": "Transportes Sullana Express",
+      "tipo_bus": "SUITE",
+      "asientos_totales": 64,
+      "ocupacion_d3": 15,
+      "ocupacion_predicha": 42.0,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "17:35",
+      "operador": "Tours Rodriguez",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 63,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 39.0,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "18:00",
+      "operador": "Terramovil",
+      "tipo_bus": "TERRA PRIME",
+      "asientos_totales": 62,
+      "ocupacion_d3": 9,
+      "ocupacion_predicha": 29.9,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "18:00",
+      "operador": "Ronco Perú",
+      "tipo_bus": "COMERCIAL",
+      "asientos_totales": 60,
+      "ocupacion_d3": 5,
+      "ocupacion_predicha": 21.5,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "18:05",
+      "operador": "Tours Rodriguez",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 63,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 34.5,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "18:15",
+      "operador": "Transportes Sullana Express",
+      "tipo_bus": "ECONOMICO",
+      "asientos_totales": 60,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 23.6,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "19:00",
+      "operador": "Tours Rodriguez",
+      "tipo_bus": "BUS CAMA",
+      "asientos_totales": 63,
+      "ocupacion_d3": 6,
+      "ocupacion_predicha": 38.1,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "19:00",
+      "operador": "Transportes Sullana Express",
+      "tipo_bus": "SUITE",
+      "asientos_totales": 64,
+      "ocupacion_d3": 11,
+      "ocupacion_predicha": 40.1,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    },
+    {
+      "hora_salida": "20:45",
+      "operador": "Ronco Perú",
+      "tipo_bus": "DOBLE VIP",
+      "asientos_totales": 43,
+      "ocupacion_d3": 0,
+      "ocupacion_predicha": 12.1,
+      "emitido_en": "2026-12-21",
+      "modelo": "XGBoost",
+      "entrenado_en": "2026-11-09T18:16:41-05:00"
+    }
+  ]
+}
